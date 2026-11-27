@@ -1,0 +1,26 @@
+{
+  "experiment_id": "U50-FT",
+  "seed": 3407,
+  "parent_id": "U50-before",
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "config": {
+    "c1": 16,
+    "c2": 32,
+    "hidden": 128,
+    "dropout_p": 0.0
+  },
+  "parameter_slots": 206922,
+  "weight_count": 206736,
+  "weight_nnz": 103368,
+  "weight_sparsity": 0.5,
+  "dense_macs": 1218048,
+  "deploy_bytes": 830592,
+  "checkpoint_hash": "5ba8c415cfff5e485b680a115095e171da8a8a9a2f2ee0aa356cee2f7e2a7562",
+  "selected_epoch": 1,
+  "train_selection_val_accuracy_gpu": 99.12,
+  "val_accuracy_cpu": 99.12,
+  "val_loss_cpu": 0.03022802974046208,
+  "test_accuracy_cpu": 99.07,
+  "test_loss": 0.026868466903002992,
+  "macro_f1": 0.9905988150275551
+}

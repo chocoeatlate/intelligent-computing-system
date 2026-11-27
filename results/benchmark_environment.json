@@ -1,0 +1,12 @@
+{
+  "affinity": [
+    2
+  ],
+  "numa_node": 0,
+  "threads": 1,
+  "hyperthread_sibling": 74,
+  "governor": "powersave",
+  "raw_measurements": 530,
+  "file_times": "created=- modified=2026-11-27 12:06:32.965555810 +0800",
+  "load_snapshot": " 12:10:01 up 3 days, 20:51, 11 users,  load average: 1.03, 2.12, 4.80"
+}

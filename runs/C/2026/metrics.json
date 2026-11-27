@@ -1,0 +1,26 @@
+{
+  "experiment_id": "C",
+  "seed": 2026,
+  "parent_id": "B",
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "config": {
+    "c1": 16,
+    "c2": 32,
+    "hidden": 128,
+    "dropout_p": 0.0
+  },
+  "parameter_slots": 206922,
+  "weight_count": 206736,
+  "weight_nnz": 206736,
+  "weight_sparsity": 0.0,
+  "dense_macs": 1218048,
+  "deploy_bytes": 830592,
+  "checkpoint_hash": "d08cc61fd66ecbac45d9da0c33a82557af45e5a2c332534d8d302be2db3db853",
+  "selected_epoch": 3,
+  "train_selection_val_accuracy_gpu": 99.17,
+  "val_accuracy_cpu": 99.17,
+  "val_loss_cpu": 0.0309394543081522,
+  "test_accuracy_cpu": 99.01,
+  "test_loss": 0.029761136550786615,
+  "macro_f1": 0.9900386694958134
+}

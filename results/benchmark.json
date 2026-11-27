@@ -1,0 +1,866 @@
+[
+  {
+    "seed": 42,
+    "experiment_id": "B",
+    "batch": 1,
+    "latency_ms": 0.20866800332441926,
+    "round_iqr_ms": 0.0012581993360072212,
+    "throughput": 4792.301570285718,
+    "measurement_iqr_ratio_max": 0.007521821317628233
+  },
+  {
+    "seed": 42,
+    "experiment_id": "B",
+    "batch": 128,
+    "latency_ms": 13.523804489523172,
+    "round_iqr_ms": 0.016986014088615775,
+    "throughput": 9464.792255697055,
+    "measurement_iqr_ratio_max": 0.007860789523191978
+  },
+  {
+    "seed": 42,
+    "experiment_id": "D",
+    "batch": 1,
+    "latency_ms": 0.2061788982246071,
+    "round_iqr_ms": 0.0008090020855888616,
+    "throughput": 4850.156871585473,
+    "measurement_iqr_ratio_max": 0.007024155168664374
+  },
+  {
+    "seed": 42,
+    "experiment_id": "D",
+    "batch": 128,
+    "latency_ms": 13.266140478663146,
+    "round_iqr_ms": 0.032612530048936605,
+    "throughput": 9648.623893729398,
+    "measurement_iqr_ratio_max": 0.005759600642237334
+  },
+  {
+    "seed": 42,
+    "experiment_id": "C",
+    "batch": 1,
+    "latency_ms": 0.20901309908367693,
+    "round_iqr_ms": 0.000254498445428935,
+    "throughput": 4784.389133427742,
+    "measurement_iqr_ratio_max": 0.003979204312123772
+  },
+  {
+    "seed": 42,
+    "experiment_id": "C",
+    "batch": 128,
+    "latency_ms": 13.539500505430624,
+    "round_iqr_ms": 0.010915013263002038,
+    "throughput": 9453.819950644402,
+    "measurement_iqr_ratio_max": 0.0037303906468329874
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U50-before",
+    "batch": 1,
+    "latency_ms": 0.2088795998133719,
+    "round_iqr_ms": 0.001859199255704869,
+    "throughput": 4787.446935428218,
+    "measurement_iqr_ratio_max": 0.005875453871845475
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U50-before",
+    "batch": 128,
+    "latency_ms": 13.48444598261267,
+    "round_iqr_ms": 0.014110002666711807,
+    "throughput": 9492.418165718325,
+    "measurement_iqr_ratio_max": 0.00499605749158694
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U50-FT",
+    "batch": 1,
+    "latency_ms": 0.20795064920093864,
+    "round_iqr_ms": 0.0008249044185504317,
+    "throughput": 4808.833268097756,
+    "measurement_iqr_ratio_max": 0.007704460421542354
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U50-FT",
+    "batch": 128,
+    "latency_ms": 13.612317008664832,
+    "round_iqr_ms": 0.0241980014834553,
+    "throughput": 9403.248537227162,
+    "measurement_iqr_ratio_max": 0.005121939109856746
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U80-before",
+    "batch": 1,
+    "latency_ms": 0.20746224909089506,
+    "round_iqr_ms": 0.0011646014172583656,
+    "throughput": 4820.1540491440055,
+    "measurement_iqr_ratio_max": 0.006666833378512202
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U80-before",
+    "batch": 128,
+    "latency_ms": 13.486162992194295,
+    "round_iqr_ms": 0.04415100556798279,
+    "throughput": 9491.209625308962,
+    "measurement_iqr_ratio_max": 0.006949851609746296
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U80-FT",
+    "batch": 1,
+    "latency_ms": 0.20953280036337674,
+    "round_iqr_ms": 0.00032269745133816654,
+    "throughput": 4772.522479849343,
+    "measurement_iqr_ratio_max": 0.005756088185100022
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U80-FT",
+    "batch": 128,
+    "latency_ms": 13.60697450581938,
+    "round_iqr_ms": 0.02176049747504294,
+    "throughput": 9406.940532243772,
+    "measurement_iqr_ratio_max": 0.005448123262739409
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U90-before",
+    "batch": 1,
+    "latency_ms": 0.2083157014567405,
+    "round_iqr_ms": 0.0018801016267389005,
+    "throughput": 4800.40627282079,
+    "measurement_iqr_ratio_max": 0.004833741817939593
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U90-before",
+    "batch": 128,
+    "latency_ms": 13.42306798323989,
+    "round_iqr_ms": 0.013899989426136017,
+    "throughput": 9535.82296981744,
+    "measurement_iqr_ratio_max": 0.0052234779664807095
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U90-FT",
+    "batch": 1,
+    "latency_ms": 0.2109775523422286,
+    "round_iqr_ms": 0.001602197880856682,
+    "throughput": 4739.840750346231,
+    "measurement_iqr_ratio_max": 0.0057893829942416205
+  },
+  {
+    "seed": 42,
+    "experiment_id": "U90-FT",
+    "batch": 128,
+    "latency_ms": 13.70652299374342,
+    "round_iqr_ms": 0.04634549259208143,
+    "throughput": 9338.619287942523,
+    "measurement_iqr_ratio_max": 0.005057825460678008
+  },
+  {
+    "seed": 42,
+    "experiment_id": "S25-before",
+    "batch": 1,
+    "latency_ms": 0.16405419737566262,
+    "round_iqr_ms": 0.0006081012543290908,
+    "throughput": 6095.546569345806,
+    "measurement_iqr_ratio_max": 0.015354614413843597
+  },
+  {
+    "seed": 42,
+    "experiment_id": "S25-before",
+    "batch": 128,
+    "latency_ms": 10.599505971185863,
+    "round_iqr_ms": 0.00974498107098043,
+    "throughput": 12076.034519718232,
+    "measurement_iqr_ratio_max": 0.00400986231840495
+  },
+  {
+    "seed": 42,
+    "experiment_id": "S25-FT",
+    "batch": 1,
+    "latency_ms": 0.16206620202865452,
+    "round_iqr_ms": 0.0008975970558822209,
+    "throughput": 6170.3179779778675,
+    "measurement_iqr_ratio_max": 0.00720004924800199
+  },
+  {
+    "seed": 42,
+    "experiment_id": "S25-FT",
+    "batch": 128,
+    "latency_ms": 10.663129010936245,
+    "round_iqr_ms": 0.02231801045127213,
+    "throughput": 12003.981183076892,
+    "measurement_iqr_ratio_max": 0.09890474606654098
+  },
+  {
+    "seed": 42,
+    "experiment_id": "S50-before",
+    "batch": 1,
+    "latency_ms": 0.1294099987717345,
+    "round_iqr_ms": 0.00026239722501484914,
+    "throughput": 7727.37817395311,
+    "measurement_iqr_ratio_max": 0.0064550415933166405
+  },
+  {
+    "seed": 42,
+    "experiment_id": "S50-before",
+    "batch": 128,
+    "latency_ms": 7.108482008334249,
+    "round_iqr_ms": 0.01149496529251337,
+    "throughput": 18006.65737775351,
+    "measurement_iqr_ratio_max": 0.006790593137156021
+  },
+  {
+    "seed": 42,
+    "experiment_id": "S50-FT",
+    "batch": 1,
+    "latency_ms": 0.12987110239919275,
+    "round_iqr_ms": 0.0006043992470949888,
+    "throughput": 7699.9423391836535,
+    "measurement_iqr_ratio_max": 0.005973067108403549
+  },
+  {
+    "seed": 42,
+    "experiment_id": "S50-FT",
+    "batch": 128,
+    "latency_ms": 7.196292048320174,
+    "round_iqr_ms": 0.011774944141507149,
+    "throughput": 17786.937931441924,
+    "measurement_iqr_ratio_max": 0.00757487040747171
+  },
+  {
+    "seed": 42,
+    "experiment_id": "Q-B",
+    "batch": 1,
+    "latency_ms": 0.2768122998531908,
+    "round_iqr_ms": 0.0017504993593320034,
+    "throughput": 3612.55623586942,
+    "measurement_iqr_ratio_max": 0.010282115211139699
+  },
+  {
+    "seed": 42,
+    "experiment_id": "Q-B",
+    "batch": 128,
+    "latency_ms": 4.4180440017953515,
+    "round_iqr_ms": 0.017046986613422632,
+    "throughput": 28972.097142532963,
+    "measurement_iqr_ratio_max": 0.005234783624200538
+  },
+  {
+    "seed": 42,
+    "experiment_id": "Q-S25",
+    "batch": 1,
+    "latency_ms": 0.27243994991295034,
+    "round_iqr_ms": 0.0011392985470592976,
+    "throughput": 3670.533636199532,
+    "measurement_iqr_ratio_max": 0.004950780481351815
+  },
+  {
+    "seed": 42,
+    "experiment_id": "Q-S25",
+    "batch": 128,
+    "latency_ms": 4.7616540105082095,
+    "round_iqr_ms": 0.0020214938558638096,
+    "throughput": 26881.41551602121,
+    "measurement_iqr_ratio_max": 0.005803335516870061
+  },
+  {
+    "seed": 42,
+    "experiment_id": "Q-S50",
+    "batch": 1,
+    "latency_ms": 0.2608857990708202,
+    "round_iqr_ms": 0.0004201458068564426,
+    "throughput": 3833.0948007198326,
+    "measurement_iqr_ratio_max": 0.005388656884782941
+  },
+  {
+    "seed": 42,
+    "experiment_id": "Q-S50",
+    "batch": 128,
+    "latency_ms": 3.6551650264300406,
+    "round_iqr_ms": 0.000714004272595048,
+    "throughput": 35018.938700290695,
+    "measurement_iqr_ratio_max": 0.025992896236408738
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "B",
+    "batch": 1,
+    "latency_ms": 0.2091619506245479,
+    "round_iqr_ms": 0.0002500019036233425,
+    "throughput": 4780.98428999178,
+    "measurement_iqr_ratio_max": 0.006883991334129359
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "B",
+    "batch": 128,
+    "latency_ms": 13.605729473056272,
+    "round_iqr_ms": 0.000651489244773984,
+    "throughput": 9407.801342330175,
+    "measurement_iqr_ratio_max": 0.004547347397316497
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "D",
+    "batch": 1,
+    "latency_ms": 0.208930647931993,
+    "round_iqr_ms": 0.0016462465282529484,
+    "throughput": 4786.277216378041,
+    "measurement_iqr_ratio_max": 0.007587156915778841
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "D",
+    "batch": 128,
+    "latency_ms": 13.488363998476416,
+    "round_iqr_ms": 0.020471983589231968,
+    "throughput": 9489.660867282222,
+    "measurement_iqr_ratio_max": 0.006697077307238254
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "C",
+    "batch": 1,
+    "latency_ms": 0.20837390329688787,
+    "round_iqr_ms": 0.0034540018532425057,
+    "throughput": 4799.065450030063,
+    "measurement_iqr_ratio_max": 0.005814151098571911
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "C",
+    "batch": 128,
+    "latency_ms": 13.699787959922105,
+    "round_iqr_ms": 0.009969982784241438,
+    "throughput": 9343.21030182775,
+    "measurement_iqr_ratio_max": 0.003773230987180177
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U50-before",
+    "batch": 1,
+    "latency_ms": 0.20883514953311533,
+    "round_iqr_ms": 0.0007611000910401399,
+    "throughput": 4788.465937059262,
+    "measurement_iqr_ratio_max": 0.006600787284897191
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U50-before",
+    "batch": 128,
+    "latency_ms": 13.62259199959226,
+    "round_iqr_ms": 0.0010785297490656376,
+    "throughput": 9396.156032848316,
+    "measurement_iqr_ratio_max": 0.0039250722560335415
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U50-FT",
+    "batch": 1,
+    "latency_ms": 0.2095598028972745,
+    "round_iqr_ms": 0.0017390993889421225,
+    "throughput": 4771.907523172259,
+    "measurement_iqr_ratio_max": 0.004929923415609914
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U50-FT",
+    "batch": 128,
+    "latency_ms": 13.666945975273848,
+    "round_iqr_ms": 0.017159036360681057,
+    "throughput": 9365.66225048206,
+    "measurement_iqr_ratio_max": 0.00448252510560032
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U80-before",
+    "batch": 1,
+    "latency_ms": 0.20884469849988818,
+    "round_iqr_ms": 0.000924599589779973,
+    "throughput": 4788.246994934063,
+    "measurement_iqr_ratio_max": 0.0057398196808403365
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U80-before",
+    "batch": 128,
+    "latency_ms": 13.531603006413206,
+    "round_iqr_ms": 0.02002599649131298,
+    "throughput": 9459.337518203522,
+    "measurement_iqr_ratio_max": 0.00534460990480242
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U80-FT",
+    "batch": 1,
+    "latency_ms": 0.20887720165774226,
+    "round_iqr_ms": 0.0004633970092982108,
+    "throughput": 4787.501900942543,
+    "measurement_iqr_ratio_max": 0.006326273777246157
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U80-FT",
+    "batch": 128,
+    "latency_ms": 13.679338968358934,
+    "round_iqr_ms": 0.005962996510788798,
+    "throughput": 9357.177294609854,
+    "measurement_iqr_ratio_max": 0.004939250036144159
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U90-before",
+    "batch": 1,
+    "latency_ms": 0.20744795037899166,
+    "round_iqr_ms": 0.0012936012353748029,
+    "throughput": 4820.486286671312,
+    "measurement_iqr_ratio_max": 0.007131235677075194
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U90-before",
+    "batch": 128,
+    "latency_ms": 13.602843973785639,
+    "round_iqr_ms": 0.024094973923638463,
+    "throughput": 9409.796969418441,
+    "measurement_iqr_ratio_max": 0.004982103725357115
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U90-FT",
+    "batch": 1,
+    "latency_ms": 0.20821570069529116,
+    "round_iqr_ms": 0.0021629501134157016,
+    "throughput": 4802.711787154941,
+    "measurement_iqr_ratio_max": 0.007487398598668922
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "U90-FT",
+    "batch": 128,
+    "latency_ms": 13.830530981067568,
+    "round_iqr_ms": 0.017082958947867155,
+    "throughput": 9254.886900236696,
+    "measurement_iqr_ratio_max": 0.008891687486119947
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "S25-before",
+    "batch": 1,
+    "latency_ms": 0.16282510187011212,
+    "round_iqr_ms": 0.0014627526979893392,
+    "throughput": 6141.559185374956,
+    "measurement_iqr_ratio_max": 0.006736669547249672
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "S25-before",
+    "batch": 128,
+    "latency_ms": 10.555788991041481,
+    "round_iqr_ms": 0.010940013453364372,
+    "throughput": 12126.047622648712,
+    "measurement_iqr_ratio_max": 0.004427502382537783
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "S25-FT",
+    "batch": 1,
+    "latency_ms": 0.16291249776259065,
+    "round_iqr_ms": 0.0004575034836306951,
+    "throughput": 6138.264490041037,
+    "measurement_iqr_ratio_max": 0.08663633053339245
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "S25-FT",
+    "batch": 128,
+    "latency_ms": 10.748777014669031,
+    "round_iqr_ms": 0.004311965312808752,
+    "throughput": 11908.331508348932,
+    "measurement_iqr_ratio_max": 0.006670246052382107
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "S50-before",
+    "batch": 1,
+    "latency_ms": 0.12976819998584688,
+    "round_iqr_ms": 8.749775588510794e-05,
+    "throughput": 7706.048169806351,
+    "measurement_iqr_ratio_max": 0.004759646455613839
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "S50-before",
+    "batch": 128,
+    "latency_ms": 6.85618698480539,
+    "round_iqr_ms": 0.012082018656656146,
+    "throughput": 18669.26912636313,
+    "measurement_iqr_ratio_max": 0.005261344996285394
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "S50-FT",
+    "batch": 1,
+    "latency_ms": 0.12950539821758866,
+    "round_iqr_ms": 0.0004469038685783744,
+    "throughput": 7721.6858429318045,
+    "measurement_iqr_ratio_max": 0.005143739323725262
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "S50-FT",
+    "batch": 128,
+    "latency_ms": 7.074429537169635,
+    "round_iqr_ms": 0.01589595922268927,
+    "throughput": 18093.331671123087,
+    "measurement_iqr_ratio_max": 0.007364616526701413
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "Q-B",
+    "batch": 1,
+    "latency_ms": 0.27683094958774745,
+    "round_iqr_ms": 0.002907396992668466,
+    "throughput": 3612.3128627387405,
+    "measurement_iqr_ratio_max": 0.006817096600530191
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "Q-B",
+    "batch": 128,
+    "latency_ms": 4.416955984197557,
+    "round_iqr_ms": 0.01879048068076372,
+    "throughput": 28979.233765956167,
+    "measurement_iqr_ratio_max": 0.003781558928180835
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "Q-S25",
+    "batch": 1,
+    "latency_ms": 0.27326539857313037,
+    "round_iqr_ms": 0.0013493961887433691,
+    "throughput": 3659.446110709781,
+    "measurement_iqr_ratio_max": 0.005149045220366849
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "Q-S25",
+    "batch": 128,
+    "latency_ms": 4.761138494359329,
+    "round_iqr_ms": 0.003187014954164624,
+    "throughput": 26884.326123183695,
+    "measurement_iqr_ratio_max": 0.0057701193500777756
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "Q-S50",
+    "batch": 1,
+    "latency_ms": 0.26163489965256304,
+    "round_iqr_ms": 0.0005003996193408858,
+    "throughput": 3822.120066275355,
+    "measurement_iqr_ratio_max": 0.005508565350928649
+  },
+  {
+    "seed": 2026,
+    "experiment_id": "Q-S50",
+    "batch": 128,
+    "latency_ms": 3.655156004242599,
+    "round_iqr_ms": 0.003606488462537527,
+    "throughput": 35019.025139126294,
+    "measurement_iqr_ratio_max": 0.006468594773157895
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "B",
+    "batch": 1,
+    "latency_ms": 0.20954310311935842,
+    "round_iqr_ms": 0.0024493027012795045,
+    "throughput": 4772.287825814946,
+    "measurement_iqr_ratio_max": 0.004759131274843515
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "B",
+    "batch": 128,
+    "latency_ms": 13.43744300538674,
+    "round_iqr_ms": 0.013160984963178635,
+    "throughput": 9525.621797888776,
+    "measurement_iqr_ratio_max": 0.004732407949104937
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "D",
+    "batch": 1,
+    "latency_ms": 0.20803740480914712,
+    "round_iqr_ms": 0.0016369041986763369,
+    "throughput": 4806.827891923555,
+    "measurement_iqr_ratio_max": 0.00449801111978229
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "D",
+    "batch": 128,
+    "latency_ms": 13.201233989093453,
+    "round_iqr_ms": 0.004146480932831764,
+    "throughput": 9696.063269975411,
+    "measurement_iqr_ratio_max": 0.005135592455142511
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "C",
+    "batch": 1,
+    "latency_ms": 0.2077629033010453,
+    "round_iqr_ms": 0.0003747001755982529,
+    "throughput": 4813.178792322781,
+    "measurement_iqr_ratio_max": 0.006620429759116851
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "C",
+    "batch": 128,
+    "latency_ms": 13.487068994436413,
+    "round_iqr_ms": 0.01451896969228983,
+    "throughput": 9490.572047403452,
+    "measurement_iqr_ratio_max": 0.006756197563564213
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U50-before",
+    "batch": 1,
+    "latency_ms": 0.208146998193115,
+    "round_iqr_ms": 0.000720348907634643,
+    "throughput": 4804.297004909089,
+    "measurement_iqr_ratio_max": 0.007875178044184425
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U50-before",
+    "batch": 128,
+    "latency_ms": 13.43561097746715,
+    "round_iqr_ms": 0.03099598689004779,
+    "throughput": 9526.920674814764,
+    "measurement_iqr_ratio_max": 0.0054554262178689444
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U50-FT",
+    "batch": 1,
+    "latency_ms": 0.2088042499963194,
+    "round_iqr_ms": 0.0020300969481468092,
+    "throughput": 4789.174549931943,
+    "measurement_iqr_ratio_max": 0.0053130444831321925
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U50-FT",
+    "batch": 128,
+    "latency_ms": 13.47751502180472,
+    "round_iqr_ms": 0.016175967175513506,
+    "throughput": 9497.299746497336,
+    "measurement_iqr_ratio_max": 0.0045867748005291135
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U80-before",
+    "batch": 1,
+    "latency_ms": 0.2077887998893857,
+    "round_iqr_ms": 0.0007134454790502732,
+    "throughput": 4812.57892885632,
+    "measurement_iqr_ratio_max": 0.0066966005447625255
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U80-before",
+    "batch": 128,
+    "latency_ms": 13.444100972265005,
+    "round_iqr_ms": 0.03549194661900401,
+    "throughput": 9520.904392496177,
+    "measurement_iqr_ratio_max": 0.004746105999828758
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U80-FT",
+    "batch": 1,
+    "latency_ms": 0.20771059789694846,
+    "round_iqr_ms": 0.001377903390675767,
+    "throughput": 4814.390840548879,
+    "measurement_iqr_ratio_max": 0.005113222563482667
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U80-FT",
+    "batch": 128,
+    "latency_ms": 13.633726484840736,
+    "round_iqr_ms": 0.00485952477902174,
+    "throughput": 9388.482315698682,
+    "measurement_iqr_ratio_max": 0.0051118214463671706
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U90-before",
+    "batch": 1,
+    "latency_ms": 0.2092309994623065,
+    "round_iqr_ms": 0.0015590485418215394,
+    "throughput": 4779.406505584047,
+    "measurement_iqr_ratio_max": 0.004776764079916135
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U90-before",
+    "batch": 128,
+    "latency_ms": 13.449363003019243,
+    "round_iqr_ms": 0.00400698627345264,
+    "throughput": 9517.179361674253,
+    "measurement_iqr_ratio_max": 0.004796343749559981
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U90-FT",
+    "batch": 1,
+    "latency_ms": 0.20794160082004964,
+    "round_iqr_ms": 0.0005345005774870461,
+    "throughput": 4809.0425199014835,
+    "measurement_iqr_ratio_max": 0.007887596563346373
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "U90-FT",
+    "batch": 128,
+    "latency_ms": 13.675749010872096,
+    "round_iqr_ms": 0.019674975192174315,
+    "throughput": 9359.633603851691,
+    "measurement_iqr_ratio_max": 0.004210966675592068
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "S25-before",
+    "batch": 1,
+    "latency_ms": 0.16189049929380417,
+    "round_iqr_ms": 0.00020085135474801606,
+    "throughput": 6177.014737505796,
+    "measurement_iqr_ratio_max": 0.006355499387546273
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "S25-before",
+    "batch": 128,
+    "latency_ms": 10.286977514624596,
+    "round_iqr_ms": 0.023088534362614155,
+    "throughput": 12442.91628109689,
+    "measurement_iqr_ratio_max": 0.0045451656335515145
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "S25-FT",
+    "batch": 1,
+    "latency_ms": 0.1624933967832476,
+    "round_iqr_ms": 0.0014596967957914092,
+    "throughput": 6154.096226654153,
+    "measurement_iqr_ratio_max": 0.0052360261062182134
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "S25-FT",
+    "batch": 128,
+    "latency_ms": 10.592631006147712,
+    "round_iqr_ms": 0.006616988684982061,
+    "throughput": 12083.872262303088,
+    "measurement_iqr_ratio_max": 0.0055707672064942045
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "S50-before",
+    "batch": 1,
+    "latency_ms": 0.1305549987591803,
+    "round_iqr_ms": 0.0005605019396170757,
+    "throughput": 7659.607134956083,
+    "measurement_iqr_ratio_max": 0.005402206548804209
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "S50-before",
+    "batch": 128,
+    "latency_ms": 6.749053951352835,
+    "round_iqr_ms": 0.007244001608341932,
+    "throughput": 18965.621096323084,
+    "measurement_iqr_ratio_max": 0.00542577658065939
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "S50-FT",
+    "batch": 1,
+    "latency_ms": 0.1296343980357051,
+    "round_iqr_ms": 0.0001734530087560361,
+    "throughput": 7714.001955905028,
+    "measurement_iqr_ratio_max": 0.006338596076874665
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "S50-FT",
+    "batch": 128,
+    "latency_ms": 6.996974989306182,
+    "round_iqr_ms": 0.005082983989268541,
+    "throughput": 18293.619770776462,
+    "measurement_iqr_ratio_max": 0.004935970895685815
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "Q-B",
+    "batch": 1,
+    "latency_ms": 0.27661279891617596,
+    "round_iqr_ms": 0.0015279016224667105,
+    "throughput": 3615.1617131173944,
+    "measurement_iqr_ratio_max": 0.01051320495686657
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "Q-B",
+    "batch": 128,
+    "latency_ms": 4.413868504343554,
+    "round_iqr_ms": 0.014896504580974579,
+    "throughput": 28999.50460101815,
+    "measurement_iqr_ratio_max": 0.004418751134573838
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "Q-S25",
+    "batch": 1,
+    "latency_ms": 0.2729316533077508,
+    "round_iqr_ms": 0.0019669998437166106,
+    "throughput": 3663.920940941304,
+    "measurement_iqr_ratio_max": 0.00565123553071071
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "Q-S25",
+    "batch": 128,
+    "latency_ms": 4.764399491250515,
+    "round_iqr_ms": 0.003239489160478115,
+    "throughput": 26865.9251255196,
+    "measurement_iqr_ratio_max": 0.005942789513920665
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "Q-S50",
+    "batch": 1,
+    "latency_ms": 0.26136490050703287,
+    "round_iqr_ms": 0.0016516976756975163,
+    "throughput": 3826.0684508901445,
+    "measurement_iqr_ratio_max": 0.006870026178570869
+  },
+  {
+    "seed": 3407,
+    "experiment_id": "Q-S50",
+    "batch": 128,
+    "latency_ms": 3.657120978459716,
+    "round_iqr_ms": 0.0019370345398783684,
+    "throughput": 35000.2093870874,
+    "measurement_iqr_ratio_max": 0.017541377897247874
+  }
+]

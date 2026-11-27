@@ -1,0 +1,8 @@
+{
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "epochs": 3,
+  "finetune": true,
+  "seed": 2026,
+  "parent": "U90-before",
+  "source_hash": "dee5f4e291a59db3cf483ab5a64ffa9380d917d797f552f0828662d14ed4d761"
+}

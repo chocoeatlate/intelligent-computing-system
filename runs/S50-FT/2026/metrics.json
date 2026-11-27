@@ -1,0 +1,26 @@
+{
+  "experiment_id": "S50-FT",
+  "seed": 2026,
+  "parent_id": "S50-before",
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "config": {
+    "c1": 8,
+    "c2": 16,
+    "hidden": 64,
+    "dropout_p": 0.0
+  },
+  "parameter_slots": 52138,
+  "weight_count": 52040,
+  "weight_nnz": 52040,
+  "weight_sparsity": 0.0,
+  "dense_macs": 333056,
+  "deploy_bytes": 211520,
+  "checkpoint_hash": "1d8ea6d44a6dc063dd09845aff0a5e65a2d18643514e581739a6c6d48d4c8fa3",
+  "selected_epoch": 3,
+  "train_selection_val_accuracy_gpu": 98.64,
+  "val_accuracy_cpu": 98.64,
+  "val_loss_cpu": 0.043703769955039024,
+  "test_accuracy_cpu": 98.64,
+  "test_loss": 0.041698234458453956,
+  "macro_f1": 0.9863800305075625
+}

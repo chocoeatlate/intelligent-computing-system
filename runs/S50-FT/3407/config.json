@@ -1,0 +1,8 @@
+{
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "epochs": 3,
+  "finetune": true,
+  "seed": 3407,
+  "parent": "S50-before",
+  "source_hash": "b43a59bda715d3c3d6cb795b38c4ec8dd37330ba3a37305e5f47c9c5d0576332"
+}

@@ -1,0 +1,28 @@
+{
+  "host": "MastUbuntu",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "python": "3.11.18",
+  "executable": "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/bin/python",
+  "torch": "2.5.1+cu121",
+  "torchvision": "0.20.1+cu121",
+  "cuda_runtime": "12.1",
+  "engines": [
+    "qnnpack",
+    "none",
+    "onednn",
+    "x86",
+    "fbgemm"
+  ],
+  "selected_gpu": "1",
+  "torch_threads": 4,
+  "gpu": "0, GPU-48136df4-0d44-cc6a-8e39-8d6d48f95fcc, NVIDIA GeForce RTX 4090, 535.230.02\n1, GPU-3fa981a4-5ea9-82c9-3059-4e9bacbd5363, NVIDIA GeForce RTX 4090, 535.230.02\n2, GPU-694ae12f-abf7-6e9d-9d78-018fd9b87736, NVIDIA GeForce RTX 4090, 535.230.02\n3, GPU-fe9df1f8-f404-603f-3cfe-cc084abce996, NVIDIA GeForce RTX 4090, 535.230.02\n4, GPU-40e1f5da-b2a6-5eb0-9454-d890cf201eb1, NVIDIA GeForce RTX 4090, 535.230.02\n5, GPU-34b3b59d-f164-cfa3-d282-e11e9e1a1417, NVIDIA GeForce RTX 4090, 535.230.02\n6, GPU-f33a8730-d81a-1fd8-b03e-78594dd3564c, NVIDIA GeForce RTX 4090, 535.230.02\n7, GPU-41abf8be-25b8-33b7-1114-ce7cc7c955e6, NVIDIA GeForce RTX 4090, 535.230.02",
+  "cpu": "架构：                                x86_64\nCPU 运行模式：                        32-bit, 64-bit\n字节序：                              Little Endian\nAddress sizes:                        46 bits physical, 57 bits virtual\nCPU:                                  144\n在线 CPU 列表：                       0-143\n每个核的线程数：                      2\n每个座的核数：                        36\n座：                                  2\nNUMA 节点：                           2\n厂商 ID：                             GenuineIntel\nCPU 系列：                            6\n型号：                                106\n型号名称：                            Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz\n步进：                                6\nCPU MHz：                             800.080\nCPU 最大 MHz：                        3500.0000\nCPU 最小 MHz：                        800.0000\nBogoMIPS：                            4200.00\n虚拟化：                              VT-x\nL1d 缓存：                            3.4 MiB\nL1i 缓存：                            2.3 MiB\nL2 缓存：                             90 MiB\nL3 缓存：                             108 MiB\nNUMA 节点0 CPU：                      0-35,72-107\nNUMA 节点1 CPU：                      36-71,108-143\nVulnerability Gather data sampling:   Mitigation; Microcode\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Reg file data sampling: Not affected\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl and seccomp\nVulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:             Mitigation; Enhanced / Automatic IBRS; IBPB conditional; RSB filling; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected\n标记：                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 invpcid_single intel_ppin ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local split_lock_detect wbnoinvd dtherm ida arat pln pts hwp hwp_act_window hwp_epp hwp_pkg_req avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq la57 rdpid fsrm md_clear pconfig flush_l1d arch_capabilities",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "matplotlib": "3.9.2",
+    "scikit-learn": "1.5.2",
+    "torch-pruning": "1.5.1"
+  },
+  "source_hash": "fdbb15a5d14db5baf89d9dde5662f0dcb703b6a2d3ea3708ce7512922ec00499"
+}

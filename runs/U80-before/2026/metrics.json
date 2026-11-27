@@ -1,0 +1,26 @@
+{
+  "experiment_id": "U80-before",
+  "seed": 2026,
+  "parent_id": "B",
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "config": {
+    "c1": 16,
+    "c2": 32,
+    "hidden": 128,
+    "dropout_p": 0.0
+  },
+  "parameter_slots": 206922,
+  "weight_count": 206736,
+  "weight_nnz": 41347,
+  "weight_sparsity": 0.8000009674173826,
+  "dense_macs": 1218048,
+  "deploy_bytes": 830592,
+  "checkpoint_hash": "b0a3de56245945092a83bba6ba560c60b17440c17501833c7558258ebf09ebf0",
+  "target_ratio": 0.8,
+  "pruned_indices": null,
+  "val_accuracy_cpu": 98.88,
+  "val_loss_cpu": 0.036117927672714,
+  "test_accuracy_cpu": 98.82,
+  "test_loss": 0.03485093200840056,
+  "macro_f1": 0.988100420693199
+}

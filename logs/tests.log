@@ -1,0 +1,9 @@
+test_mask_survives_update (test_invariants.Invariants.test_mask_survives_update) ... ok
+test_masked_export_preserves_experiment_name (test_invariants.Invariants.test_masked_export_preserves_experiment_name) ... ok
+test_shape_and_count (test_invariants.Invariants.test_shape_and_count) ... ok
+test_structured_dependencies (test_invariants.Invariants.test_structured_dependencies) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.144s
+
+OK

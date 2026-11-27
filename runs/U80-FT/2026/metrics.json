@@ -1,0 +1,26 @@
+{
+  "experiment_id": "U80-FT",
+  "seed": 2026,
+  "parent_id": "U80-before",
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "config": {
+    "c1": 16,
+    "c2": 32,
+    "hidden": 128,
+    "dropout_p": 0.0
+  },
+  "parameter_slots": 206922,
+  "weight_count": 206736,
+  "weight_nnz": 41347,
+  "weight_sparsity": 0.8000009674173826,
+  "dense_macs": 1218048,
+  "deploy_bytes": 830592,
+  "checkpoint_hash": "7e6bac54e5b8bdca85dcf2dbbdfc7ed09e16e30dedb4d8af658a67c9dbe1da7a",
+  "selected_epoch": 2,
+  "train_selection_val_accuracy_gpu": 99.11,
+  "val_accuracy_cpu": 99.11,
+  "val_loss_cpu": 0.029623480070196093,
+  "test_accuracy_cpu": 99.05,
+  "test_loss": 0.027482947169686668,
+  "macro_f1": 0.9904612184461163
+}

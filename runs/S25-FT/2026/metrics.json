@@ -1,0 +1,26 @@
+{
+  "experiment_id": "S25-FT",
+  "seed": 2026,
+  "parent_id": "S25-before",
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "config": {
+    "c1": 12,
+    "c2": 24,
+    "hidden": 96,
+    "dropout_p": 0.0
+  },
+  "parameter_slots": 116698,
+  "weight_count": 116556,
+  "weight_nnz": 116556,
+  "weight_sparsity": 0.0,
+  "dense_macs": 706560,
+  "deploy_bytes": 469760,
+  "checkpoint_hash": "a82b93c0e7529961f1ee8518f021ad56d87f85158105d99af6a3bcbd48831325",
+  "selected_epoch": 3,
+  "train_selection_val_accuracy_gpu": 99.05,
+  "val_accuracy_cpu": 99.05,
+  "val_loss_cpu": 0.03125609600041061,
+  "test_accuracy_cpu": 99.02,
+  "test_loss": 0.030418887753318996,
+  "macro_f1": 0.9901618184640608
+}

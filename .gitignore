@@ -1,0 +1,10 @@
+.conda-envs/
+.conda-pkgs/
+.pip-cache/
+__pycache__/
+*.tmp
+.run.lock
+report_bundle/
+
+.upload/
+report/build/

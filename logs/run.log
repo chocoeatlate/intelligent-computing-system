@@ -1,0 +1,380 @@
+STAGE environment 2026-11-27T11:44:16+08:00
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/sdb/xy/智能计算系统/src/run.py", line 6, in <module>
+    from .quantization import quantize_all,convert,audit,load_artifact
+  File "/mnt/sdb/xy/智能计算系统/src/quantization.py", line 5, in <module>
+    from torch.ao.quantization.backend_config import get_x86_backend_config,get_fbgemm_backend_config
+ImportError: cannot import name 'get_x86_backend_config' from 'torch.ao.quantization.backend_config' (/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/backend_config/__init__.py)
+STAGE environment 2026-11-27T11:44:55+08:00
+STAGE data 2026-11-27T11:44:58+08:00
+Downloading http://yann.lecun.com/exdb/mnist/train-images-idx3-ubyte.gz
+Failed to download (trying next):
+HTTP Error 404: Not Found
+
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/train-images-idx3-ubyte.gz
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/train-images-idx3-ubyte.gz to /mnt/sdb/xy/智能计算系统/data/MNIST/raw/train-images-idx3-ubyte.gz
+0.3%0.7%1.0%1.3%1.7%2.0%2.3%2.6%3.0%3.3%3.6%4.0%4.3%4.6%5.0%5.3%5.6%6.0%6.3%6.6%6.9%7.3%7.6%7.9%8.3%8.6%8.9%9.3%9.6%9.9%10.2%10.6%10.9%11.2%11.6%11.9%12.2%12.6%12.9%13.2%13.6%13.9%14.2%14.5%14.9%15.2%15.5%15.9%16.2%16.5%16.9%17.2%17.5%17.9%18.2%18.5%18.8%19.2%19.5%19.8%20.2%20.5%20.8%21.2%21.5%21.8%22.1%22.5%22.8%23.1%23.5%23.8%24.1%24.5%24.8%25.1%25.5%25.8%26.1%26.4%26.8%27.1%27.4%27.8%28.1%28.4%28.8%29.1%29.4%29.8%30.1%30.4%30.7%31.1%31.4%31.7%32.1%32.4%32.7%33.1%33.4%33.7%34.0%34.4%34.7%35.0%35.4%35.7%36.0%36.4%36.7%37.0%37.4%37.7%38.0%38.3%38.7%39.0%39.3%39.7%40.0%40.3%40.7%41.0%41.3%41.7%42.0%42.3%42.6%43.0%43.3%43.6%44.0%44.3%44.6%45.0%45.3%45.6%45.9%46.3%46.6%46.9%47.3%47.6%47.9%48.3%48.6%48.9%49.3%49.6%49.9%50.2%50.6%50.9%51.2%51.6%51.9%52.2%52.6%52.9%53.2%53.6%53.9%54.2%54.5%54.9%55.2%55.5%55.9%56.2%56.5%56.9%57.2%57.5%57.9%58.2%58.5%58.8%59.2%59.5%59.8%60.2%60.5%60.8%61.2%61.5%61.8%62.1%62.5%62.8%63.1%63.5%63.8%64.1%64.5%64.8%65.1%65.5%65.8%66.1%66.4%66.8%67.1%67.4%67.8%68.1%68.4%68.8%69.1%69.4%69.8%70.1%70.4%70.7%71.1%71.4%71.7%72.1%72.4%72.7%73.1%73.4%73.7%74.0%74.4%74.7%75.0%75.4%75.7%76.0%76.4%76.7%77.0%77.4%77.7%78.0%78.3%78.7%79.0%79.3%79.7%80.0%80.3%80.7%81.0%81.3%81.7%82.0%82.3%82.6%83.0%83.3%83.6%84.0%84.3%84.6%85.0%85.3%85.6%85.9%86.3%86.6%86.9%87.3%87.6%87.9%88.3%88.6%88.9%89.3%89.6%89.9%90.2%90.6%90.9%91.2%91.6%91.9%92.2%92.6%92.9%93.2%93.6%93.9%94.2%94.5%94.9%95.2%95.5%95.9%96.2%96.5%96.9%97.2%97.5%97.9%98.2%98.5%98.8%99.2%99.5%99.8%100.0%
+Extracting /mnt/sdb/xy/智能计算系统/data/MNIST/raw/train-images-idx3-ubyte.gz to /mnt/sdb/xy/智能计算系统/data/MNIST/raw
+
+Downloading http://yann.lecun.com/exdb/mnist/train-labels-idx1-ubyte.gz
+Failed to download (trying next):
+HTTP Error 404: Not Found
+
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/train-labels-idx1-ubyte.gz
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/train-labels-idx1-ubyte.gz to /mnt/sdb/xy/智能计算系统/data/MNIST/raw/train-labels-idx1-ubyte.gz
+100.0%
+Extracting /mnt/sdb/xy/智能计算系统/data/MNIST/raw/train-labels-idx1-ubyte.gz to /mnt/sdb/xy/智能计算系统/data/MNIST/raw
+
+Downloading http://yann.lecun.com/exdb/mnist/t10k-images-idx3-ubyte.gz
+Failed to download (trying next):
+HTTP Error 404: Not Found
+
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/t10k-images-idx3-ubyte.gz
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/t10k-images-idx3-ubyte.gz to /mnt/sdb/xy/智能计算系统/data/MNIST/raw/t10k-images-idx3-ubyte.gz
+2.0%4.0%6.0%7.9%9.9%11.9%13.9%15.9%17.9%19.9%21.9%23.8%25.8%27.8%29.8%31.8%33.8%35.8%37.8%39.7%41.7%43.7%45.7%47.7%49.7%51.7%53.7%55.6%57.6%59.6%61.6%63.6%65.6%67.6%69.6%71.5%73.5%75.5%77.5%79.5%81.5%83.5%85.5%87.4%89.4%91.4%93.4%95.4%97.4%99.4%100.0%
+Extracting /mnt/sdb/xy/智能计算系统/data/MNIST/raw/t10k-images-idx3-ubyte.gz to /mnt/sdb/xy/智能计算系统/data/MNIST/raw
+
+Downloading http://yann.lecun.com/exdb/mnist/t10k-labels-idx1-ubyte.gz
+Failed to download (trying next):
+HTTP Error 404: Not Found
+
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/t10k-labels-idx1-ubyte.gz
+Downloading https://ossci-datasets.s3.amazonaws.com/mnist/t10k-labels-idx1-ubyte.gz to /mnt/sdb/xy/智能计算系统/data/MNIST/raw/t10k-labels-idx1-ubyte.gz
+100.0%
+Extracting /mnt/sdb/xy/智能计算系统/data/MNIST/raw/t10k-labels-idx1-ubyte.gz to /mnt/sdb/xy/智能计算系统/data/MNIST/raw
+
+DATA READY 0.13058599829673767 0.3080126643180847
+STAGE smoke 2026-11-27T11:45:11+08:00
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/sdb/xy/智能计算系统/src/run.py", line 77, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/src/run.py", line 76, in main
+    {'data':lambda:print('DATA READY',data.mean,data.std,flush=True),'smoke':lambda:smoke(data),'train':lambda:train_all(data),'prune':lambda:prune_all(data),'quantize':lambda:quantize_all(data),'freeze':lambda:freeze(data),'test':lambda:test(data)}[a.stage]()
+  File "/mnt/sdb/xy/智能计算系统/src/run.py", line 76, in <lambda>
+    {'data':lambda:print('DATA READY',data.mean,data.std,flush=True),'smoke':lambda:smoke(data),'train':lambda:train_all(data),'prune':lambda:prune_all(data),'quantize':lambda:quantize_all(data),'freeze':lambda:freeze(data),'test':lambda:test(data)}[a.stage]()
+                                                                                    ^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/src/run.py", line 21, in smoke
+    assert q(torch.zeros(128,1,28,28)).shape==(128,10)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/fx/graph_module.py", line 784, in call_wrapped
+    return self._wrapped_call(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/fx/graph_module.py", line 361, in __call__
+    raise e
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/fx/graph_module.py", line 348, in __call__
+    return super(self.cls, obj).__call__(*args, **kwargs)  # type: ignore[misc]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<eval_with_key>.5", line 17, in forward
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/nn/intrinsic/quantized/modules/linear_relu.py", line 39, in forward
+    return torch.ops.quantized.linear_relu(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/_ops.py", line 1116, in __call__
+    return self._op(*args, **(kwargs or {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: quantized_resize_cpu_ does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True)'. You can turn off determinism just for this operation, or you can use the 'warn_only=True' option, if that's acceptable for your application. You can also file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation.
+STAGE environment 2026-11-27T11:45:51+08:00
+STAGE data 2026-11-27T11:45:54+08:00
+DATA READY 0.13058599829673767 0.3080126643180847
+STAGE smoke 2026-11-27T11:45:58+08:00
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+SMOKE PASS 100.0
+STAGE train 2026-11-27T11:46:03+08:00
+B seed=42 epoch=1/8 val=97.57 loss=0.0797 seconds=3.8
+B seed=42 epoch=2/8 val=97.94 loss=0.0653 seconds=3.4
+B seed=42 epoch=3/8 val=98.72 loss=0.0401 seconds=3.5
+B seed=42 epoch=4/8 val=98.54 loss=0.0461 seconds=2.9
+B seed=42 epoch=5/8 val=98.94 loss=0.0340 seconds=2.8
+B seed=42 epoch=6/8 val=98.94 loss=0.0357 seconds=2.9
+B seed=42 epoch=7/8 val=98.96 loss=0.0350 seconds=2.7
+B seed=42 epoch=8/8 val=99.01 loss=0.0324 seconds=2.5
+D seed=42 epoch=1/8 val=97.29 loss=0.0904 seconds=2.7
+D seed=42 epoch=2/8 val=97.99 loss=0.0619 seconds=2.9
+D seed=42 epoch=3/8 val=98.67 loss=0.0429 seconds=3.6
+D seed=42 epoch=4/8 val=98.64 loss=0.0428 seconds=3.4
+D seed=42 epoch=5/8 val=98.75 loss=0.0364 seconds=3.5
+D seed=42 epoch=6/8 val=99.10 loss=0.0328 seconds=3.5
+D seed=42 epoch=7/8 val=99.06 loss=0.0317 seconds=3.4
+D seed=42 epoch=8/8 val=99.14 loss=0.0314 seconds=3.5
+C seed=42 epoch=1/3 val=99.17 loss=0.0308 seconds=3.4
+C seed=42 epoch=2/3 val=99.09 loss=0.0329 seconds=3.4
+C seed=42 epoch=3/3 val=99.11 loss=0.0319 seconds=3.4
+B seed=2026 epoch=1/8 val=97.55 loss=0.0813 seconds=3.4
+B seed=2026 epoch=2/8 val=98.21 loss=0.0610 seconds=3.7
+B seed=2026 epoch=3/8 val=98.55 loss=0.0478 seconds=3.3
+B seed=2026 epoch=4/8 val=98.60 loss=0.0473 seconds=3.4
+B seed=2026 epoch=5/8 val=98.79 loss=0.0413 seconds=3.5
+B seed=2026 epoch=6/8 val=99.11 loss=0.0322 seconds=3.4
+B seed=2026 epoch=7/8 val=98.95 loss=0.0354 seconds=3.3
+B seed=2026 epoch=8/8 val=99.03 loss=0.0367 seconds=3.4
+D seed=2026 epoch=1/8 val=96.96 loss=0.0932 seconds=3.5
+D seed=2026 epoch=2/8 val=98.15 loss=0.0608 seconds=3.4
+D seed=2026 epoch=3/8 val=98.44 loss=0.0492 seconds=3.4
+D seed=2026 epoch=4/8 val=98.72 loss=0.0454 seconds=3.4
+D seed=2026 epoch=5/8 val=98.94 loss=0.0375 seconds=3.5
+D seed=2026 epoch=6/8 val=99.03 loss=0.0352 seconds=3.5
+D seed=2026 epoch=7/8 val=99.06 loss=0.0352 seconds=3.4
+D seed=2026 epoch=8/8 val=99.04 loss=0.0324 seconds=3.4
+C seed=2026 epoch=1/3 val=99.15 loss=0.0304 seconds=3.4
+C seed=2026 epoch=2/3 val=99.06 loss=0.0305 seconds=3.4
+C seed=2026 epoch=3/3 val=99.17 loss=0.0309 seconds=3.4
+B seed=3407 epoch=1/8 val=97.30 loss=0.0868 seconds=3.3
+B seed=3407 epoch=2/8 val=98.65 loss=0.0471 seconds=3.4
+B seed=3407 epoch=3/8 val=98.38 loss=0.0495 seconds=3.4
+B seed=3407 epoch=4/8 val=98.71 loss=0.0414 seconds=3.6
+B seed=3407 epoch=5/8 val=98.73 loss=0.0426 seconds=3.4
+B seed=3407 epoch=6/8 val=98.89 loss=0.0331 seconds=3.4
+B seed=3407 epoch=7/8 val=99.01 loss=0.0325 seconds=3.9
+B seed=3407 epoch=8/8 val=98.96 loss=0.0340 seconds=4.0
+D seed=3407 epoch=1/8 val=97.42 loss=0.0859 seconds=4.0
+D seed=3407 epoch=2/8 val=98.31 loss=0.0552 seconds=4.1
+D seed=3407 epoch=3/8 val=98.74 loss=0.0428 seconds=4.0
+D seed=3407 epoch=4/8 val=98.84 loss=0.0405 seconds=4.1
+D seed=3407 epoch=5/8 val=98.89 loss=0.0380 seconds=3.5
+D seed=3407 epoch=6/8 val=98.97 loss=0.0331 seconds=3.4
+D seed=3407 epoch=7/8 val=99.09 loss=0.0326 seconds=3.8
+D seed=3407 epoch=8/8 val=99.05 loss=0.0296 seconds=3.6
+C seed=3407 epoch=1/3 val=99.13 loss=0.0307 seconds=3.4
+C seed=3407 epoch=2/3 val=98.98 loss=0.0328 seconds=3.5
+C seed=3407 epoch=3/3 val=99.07 loss=0.0323 seconds=3.6
+STAGE prune 2026-11-27T11:49:28+08:00
+U50-FT seed=42 epoch=1/3 val=99.14 loss=0.0303 seconds=4.0
+U50-FT seed=42 epoch=2/3 val=99.12 loss=0.0312 seconds=4.1
+U50-FT seed=42 epoch=3/3 val=99.17 loss=0.0310 seconds=4.2
+U80-FT seed=42 epoch=1/3 val=99.13 loss=0.0299 seconds=4.1
+U80-FT seed=42 epoch=2/3 val=99.12 loss=0.0298 seconds=4.3
+U80-FT seed=42 epoch=3/3 val=99.08 loss=0.0294 seconds=4.3
+U90-FT seed=42 epoch=1/3 val=98.85 loss=0.0397 seconds=4.2
+U90-FT seed=42 epoch=2/3 val=98.95 loss=0.0343 seconds=3.6
+U90-FT seed=42 epoch=3/3 val=98.96 loss=0.0325 seconds=4.1
+S25-FT seed=42 epoch=1/3 val=99.10 loss=0.0318 seconds=4.0
+S25-FT seed=42 epoch=2/3 val=99.13 loss=0.0315 seconds=4.1
+S25-FT seed=42 epoch=3/3 val=99.00 loss=0.0311 seconds=4.1
+S50-FT seed=42 epoch=1/3 val=98.62 loss=0.0583 seconds=4.0
+S50-FT seed=42 epoch=2/3 val=98.74 loss=0.0467 seconds=4.1
+S50-FT seed=42 epoch=3/3 val=98.78 loss=0.0425 seconds=4.0
+U50-FT seed=2026 epoch=1/3 val=99.14 loss=0.0301 seconds=4.3
+U50-FT seed=2026 epoch=2/3 val=99.09 loss=0.0301 seconds=4.4
+U50-FT seed=2026 epoch=3/3 val=99.14 loss=0.0311 seconds=4.3
+U80-FT seed=2026 epoch=1/3 val=99.08 loss=0.0296 seconds=4.3
+U80-FT seed=2026 epoch=2/3 val=99.11 loss=0.0296 seconds=4.1
+U80-FT seed=2026 epoch=3/3 val=99.11 loss=0.0303 seconds=3.9
+U90-FT seed=2026 epoch=1/3 val=98.95 loss=0.0356 seconds=3.9
+U90-FT seed=2026 epoch=2/3 val=99.06 loss=0.0332 seconds=3.9
+U90-FT seed=2026 epoch=3/3 val=99.04 loss=0.0326 seconds=3.9
+S25-FT seed=2026 epoch=1/3 val=98.96 loss=0.0321 seconds=3.7
+S25-FT seed=2026 epoch=2/3 val=99.01 loss=0.0314 seconds=3.7
+S25-FT seed=2026 epoch=3/3 val=99.05 loss=0.0313 seconds=4.0
+S50-FT seed=2026 epoch=1/3 val=98.36 loss=0.0568 seconds=3.7
+S50-FT seed=2026 epoch=2/3 val=98.58 loss=0.0476 seconds=4.0
+S50-FT seed=2026 epoch=3/3 val=98.64 loss=0.0437 seconds=3.9
+U50-FT seed=3407 epoch=1/3 val=99.12 loss=0.0302 seconds=3.9
+U50-FT seed=3407 epoch=2/3 val=99.06 loss=0.0318 seconds=3.9
+U50-FT seed=3407 epoch=3/3 val=99.06 loss=0.0319 seconds=4.4
+U80-FT seed=3407 epoch=1/3 val=99.04 loss=0.0311 seconds=4.0
+U80-FT seed=3407 epoch=2/3 val=99.06 loss=0.0314 seconds=3.8
+U80-FT seed=3407 epoch=3/3 val=99.12 loss=0.0313 seconds=4.0
+U90-FT seed=3407 epoch=1/3 val=98.76 loss=0.0411 seconds=4.1
+U90-FT seed=3407 epoch=2/3 val=98.88 loss=0.0361 seconds=4.3
+U90-FT seed=3407 epoch=3/3 val=98.93 loss=0.0340 seconds=4.4
+S25-FT seed=3407 epoch=1/3 val=98.95 loss=0.0349 seconds=3.0
+S25-FT seed=3407 epoch=2/3 val=99.00 loss=0.0334 seconds=3.6
+S25-FT seed=3407 epoch=3/3 val=99.08 loss=0.0318 seconds=3.7
+S50-FT seed=3407 epoch=1/3 val=98.06 loss=0.0805 seconds=3.4
+S50-FT seed=3407 epoch=2/3 val=98.52 loss=0.0556 seconds=3.6
+S50-FT seed=3407 epoch=3/3 val=98.69 loss=0.0472 seconds=4.0
+STAGE quantize 2026-11-27T11:52:40+08:00
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/_utils.py:413: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  device=storage.device,
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+Q-B 42 {'accuracy': 99.03, 'loss': 0.03259627506844699, 'macro_f1': 0.9902712060125758, 'samples': 10000}
+Q-S25 42 {'accuracy': 99.09, 'loss': 0.03188088350407779, 'macro_f1': 0.9908493905178691, 'samples': 10000}
+Q-S50 42 {'accuracy': 98.77, 'loss': 0.04284514933973551, 'macro_f1': 0.987630203894924, 'samples': 10000}
+Q-B 2026 {'accuracy': 99.06, 'loss': 0.03226111664418131, 'macro_f1': 0.9905423362473865, 'samples': 10000}
+Q-S25 2026 {'accuracy': 99.03, 'loss': 0.03121511162314564, 'macro_f1': 0.9902861948524972, 'samples': 10000}
+Q-S50 2026 {'accuracy': 98.63, 'loss': 0.04396659202054143, 'macro_f1': 0.9862348655297122, 'samples': 10000}
+Q-B 3407 {'accuracy': 99.0, 'loss': 0.03252960945218802, 'macro_f1': 0.9899401118396771, 'samples': 10000}
+Q-S25 3407 {'accuracy': 99.06, 'loss': 0.03198202546667308, 'macro_f1': 0.9905479970108741, 'samples': 10000}
+Q-S50 3407 {'accuracy': 98.71, 'loss': 0.04714140376448631, 'macro_f1': 0.9870187591657205, 'samples': 10000}
+STAGE freeze 2026-11-27T11:52:55+08:00
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/sdb/xy/智能计算系统/src/run.py", line 97, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/src/run.py", line 96, in main
+    {'data':lambda:print('DATA READY',data.mean,data.std,flush=True),'smoke':lambda:smoke(data),'train':lambda:train_all(data),'prune':lambda:prune_all(data),'quantize':lambda:quantize_all(data),'freeze':lambda:freeze(data),'test':lambda:test(data)}[a.stage]()
+  File "/mnt/sdb/xy/智能计算系统/src/run.py", line 96, in <lambda>
+    {'data':lambda:print('DATA READY',data.mean,data.std,flush=True),'smoke':lambda:smoke(data),'train':lambda:train_all(data),'prune':lambda:prune_all(data),'quantize':lambda:quantize_all(data),'freeze':lambda:freeze(data),'test':lambda:test(data)}[a.stage]()
+                                                                                                                                                                                                                   ^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/src/run.py", line 33, in freeze
+    m=load_artifact(name,seed);v=evaluate(m,data.loader('val'))
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/src/quantization.py", line 42, in load_artifact
+    s=torch.load(ROOT/f'artifacts/{seed}/{name}.pt',map_location='cpu',weights_only=False)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/serialization.py", line 1319, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/serialization.py", line 659, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/serialization.py", line 640, in __init__
+    super().__init__(open(name, mode))
+                     ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/sdb/xy/智能计算系统/artifacts/42/U50-before.pt'
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/_utils.py:413: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  device=storage.device,
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FROZEN ['B', 'D', 'C', 'U50-FT', 'U80-FT', 'U90-FT', 'S25-FT', 'S50-FT', 'Q-B', 'Q-S25', 'Q-S50']
+TEST B 42 99.08
+TEST D 42 99.11
+TEST C 42 99.19
+TEST U50-before 42 99.0
+TEST U50-FT 42 99.18
+TEST U80-before 42 98.59
+TEST U80-FT 42 99.11
+TEST U90-before 42 93.75
+TEST U90-FT 42 98.97
+TEST S25-before 42 93.23
+TEST S25-FT 42 99.15
+TEST S50-before 42 57.79
+TEST S50-FT 42 98.9
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/_utils.py:413: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  device=storage.device,
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+TEST Q-B 42 99.1
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+TEST Q-S25 42 99.08
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+TEST Q-S50 42 98.81
+TEST B 2026 99.04
+TEST D 2026 98.97
+TEST C 2026 99.01
+TEST U50-before 2026 98.99
+TEST U50-FT 2026 99.06
+TEST U80-before 2026 98.82
+TEST U80-FT 2026 99.05
+TEST U90-before 2026 97.44
+TEST U90-FT 2026 98.93
+TEST S25-before 2026 96.73
+TEST S25-FT 2026 99.02
+TEST S50-before 2026 88.89
+TEST S50-FT 2026 98.64
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+TEST Q-B 2026 98.99
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+TEST Q-S25 2026 98.94
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+TEST Q-S50 2026 98.63
+TEST B 3407 99.05
+TEST D 3407 99.1
+TEST C 3407 99.05
+TEST U50-before 3407 99.07
+TEST U50-FT 3407 99.07
+TEST U80-before 3407 98.73
+TEST U80-FT 3407 99.1
+TEST U90-before 3407 95.22
+TEST U90-FT 3407 98.98
+TEST S25-before 3407 89.48
+TEST S25-FT 3407 99.08
+TEST S50-before 3407 51.85
+TEST S50-FT 3407 98.7
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+TEST Q-B 3407 98.99
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+TEST Q-S25 3407 99.03
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+TEST Q-S50 3407 98.75
+No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/_utils.py:413: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  device=storage.device,
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+BENCH ROUND 1
+BENCH ROUND 2
+BENCH ROUND 3
+BENCH ROUND 4
+BENCH ROUND 5
+BENCH RETRY S25-before 42 128
+BENCH RETRY B 2026 1
+BENCH RETRY B 2026 128
+BENCH RETRY U50-before 2026 1
+BENCH RETRY U50-before 2026 128
+BENCH RETRY S25-FT 2026 128
+BENCH RETRY C 3407 1
+BENCH RETRY C 3407 128
+BENCH RETRY U80-before 3407 1
+BENCH RETRY S25-before 3407 1
+SUMMARY COMPLETE {'eligible': ['B', 'D', 'C', 'U50-FT', 'U80-FT', 'U90-FT', 'S25-FT', 'S50-FT', 'Q-B', 'Q-S25', 'Q-S50'], 'threshold_pp': 0.5, 'source_hash': 'dee5f4e291a59db3cf483ab5a64ffa9380d917d797f552f0828662d14ed4d761', 'config_hash': '09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b', 'test_used': False, 'smallest': 'Q-S50', 'fastest': 'S50-FT'}
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/_utils.py:413: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  device=storage.device,
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+RELOAD VERIFY PASS
+ALL_STAGES_COMPLETE

@@ -1,0 +1,26 @@
+{
+  "experiment_id": "U90-FT",
+  "seed": 42,
+  "parent_id": "U90-before",
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "config": {
+    "c1": 16,
+    "c2": 32,
+    "hidden": 128,
+    "dropout_p": 0.0
+  },
+  "parameter_slots": 206922,
+  "weight_count": 206736,
+  "weight_nnz": 20674,
+  "weight_sparsity": 0.8999980651652348,
+  "dense_macs": 1218048,
+  "deploy_bytes": 830592,
+  "checkpoint_hash": "a83cff145ce859b29fee7794953f4a88d106ba17dee7d95179af2e1cdbdecd39",
+  "selected_epoch": 3,
+  "train_selection_val_accuracy_gpu": 98.96,
+  "val_accuracy_cpu": 98.96,
+  "val_loss_cpu": 0.03248703127801418,
+  "test_accuracy_cpu": 98.97,
+  "test_loss": 0.030032911094464362,
+  "macro_f1": 0.9896127216642286
+}

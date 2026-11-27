@@ -1,0 +1,26 @@
+{
+  "experiment_id": "U50-before",
+  "seed": 2026,
+  "parent_id": "B",
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "config": {
+    "c1": 16,
+    "c2": 32,
+    "hidden": 128,
+    "dropout_p": 0.0
+  },
+  "parameter_slots": 206922,
+  "weight_count": 206736,
+  "weight_nnz": 103368,
+  "weight_sparsity": 0.5,
+  "dense_macs": 1218048,
+  "deploy_bytes": 830592,
+  "checkpoint_hash": "52e3d7879c92bdd006a5adeac9eba52ab644be58d70d4cd834d53c6d72a8ce8c",
+  "target_ratio": 0.5,
+  "pruned_indices": null,
+  "val_accuracy_cpu": 99.07,
+  "val_loss_cpu": 0.03249689339296892,
+  "test_accuracy_cpu": 98.99,
+  "test_loss": 0.028991768249298912,
+  "macro_f1": 0.9898281968895963
+}

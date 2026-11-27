@@ -1,0 +1,8 @@
+{
+  "config_hash": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b",
+  "epochs": 8,
+  "finetune": false,
+  "seed": 42,
+  "parent": null,
+  "source_hash": "90a44ad16214242c9a88d6ddbcf06c78c5b8ffb3ce710acae887b12099888cb2"
+}

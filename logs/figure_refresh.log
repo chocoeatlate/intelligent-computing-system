@@ -1,0 +1,1 @@
+SUMMARY COMPLETE {'eligible': ['B', 'D', 'C', 'U50-FT', 'U80-FT', 'U90-FT', 'S25-FT', 'S50-FT', 'Q-B', 'Q-S25', 'Q-S50'], 'threshold_pp': 0.5, 'source_hash': 'dee5f4e291a59db3cf483ab5a64ffa9380d917d797f552f0828662d14ed4d761', 'config_hash': '09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b', 'test_used': False, 'smallest': 'Q-S50', 'fastest': 'S50-FT'}
