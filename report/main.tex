@@ -1,0 +1,42 @@
+\documentclass[UTF8,a4paper,zihao=-4]{ctexart}
+\usepackage[margin=2.35cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,longtable,graphicx,float}
+\usepackage{caption,subcaption,xcolor,listings,tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{智能计算系统第一次实验作业}\fancyhead[R]{MNIST CNN 压缩实验}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\parindent}{2em}\setlength{\parskip}{0.3em}
+\captionsetup{font=small,labelfont=bf}
+\lstset{language=Python,basicstyle=\ttfamily\small,breaklines=true,columns=fullflexible,frame=single,rulecolor=\color{gray!40},keywordstyle=\color{blue!60!black},commentstyle=\color{gray},showstringspaces=false}
+\newcommand{\fig}[4][0.96]{\begin{figure}[htbp]\centering\includegraphics[width=#1\linewidth]{figures/#2.pdf}\caption{#3}\label{#4}\end{figure}}
+\makeatletter\let\inputrows\@@input\makeatother
+\title{基于 MNIST 的轻量 CNN 构建与训练\\\large Dropout、剪枝和 INT8 量化的实验比较}
+\author{智能计算系统课程实验报告}
+\date{2026 年 11 月 27 日}
+\begin{document}
+\maketitle
+\input{sections/abstract}
+\clearpage
+\tableofcontents
+\clearpage
+\input{sections/task}
+\input{sections/theory}
+\input{sections/implementation}
+\input{sections/results}
+\input{sections/views}
+\clearpage
+\begin{thebibliography}{9}\raggedright
+\bibitem{assignment} 智能计算系统课程组. 2026 智能计算系统：第一次实验作业，深度学习训练. 课程 PPT，2026.
+\bibitem{mnist} PyTorch Contributors. torchvision.datasets.MNIST. \url{https://docs.pytorch.org/vision/stable/generated/torchvision.datasets.MNIST.html}.
+\bibitem{adam} Kingma D P, Ba J. Adam: A Method for Stochastic Optimization. ICLR, 2015. \url{https://arxiv.org/abs/1412.6980}.
+\bibitem{dropout} Srivastava N, Hinton G, Krizhevsky A, et al. Dropout: A Simple Way to Prevent Neural Networks from Overfitting. Journal of Machine Learning Research, 2014, 15(56): 1929--1958.
+\bibitem{prune} PyTorch Contributors. Pruning Tutorial. \url{https://docs.pytorch.org/tutorials/intermediate/pruning_tutorial.html}.
+\bibitem{tp} Fang G, Ma X, Song M, et al. DepGraph: Towards Any Structural Pruning. CVPR, 2023. 官方实现：\url{https://github.com/VainF/Torch-Pruning}.
+\bibitem{quant} PyTorch Contributors. FX Graph Mode Quantization, v2.5.1. \url{https://github.com/pytorch/pytorch/blob/v2.5.1/torch/ao/quantization/quantize_fx.py}.
+\bibitem{brevitas} Brevitas Contributors. Brevitas: Neural Network Quantization in PyTorch. \url{https://github.com/Xilinx/brevitas}.
+\bibitem{bench} PyTorch Contributors. torch.utils.benchmark. \url{https://docs.pytorch.org/docs/stable/benchmark_utils.html}.
+\end{thebibliography}
+\end{document}

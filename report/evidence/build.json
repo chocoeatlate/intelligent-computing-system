@@ -1,0 +1,42 @@
+{
+  "pages": 19,
+  "pdf_sha256": "287c181b12fea21ad2f05bfb266f6e603f0da163005c794b1b6a774f74f5b72e",
+  "source_sha256": {
+    "main.tex": "71fa8229f1cceb5729c0a3c5a269a24c13c23b53a3e19951740afb7181723b95",
+    "sections\\abstract.tex": "42dc26f0600ef378176b1b31f092cba3012102fde7b4c91b2fb1c8bc4a1b2213",
+    "sections\\implementation.tex": "0ddd096e671a6c7a1d7378be0dd150e0de2b2e10b8526c7cf59c64fd32a45044",
+    "sections\\results.tex": "bf0b5688a8fed8a30030f160f8aab3126f2f9642635c5f157bd92d93f66be57f",
+    "sections\\task.tex": "9283f165e9f1e8cbccddad32bfcb265a26823e02633b3a464639c107e0c33495",
+    "sections\\theory.tex": "f23ffb327ddc6d34f88891d571fe18fcf3b0010473d2892cfa83b0dbe438acb8",
+    "sections\\views.tex": "347c98c8632e6e5ef5a10d0cd0afd07d99e5674726b0c410f0c2897a1a9ef167",
+    "tables\\accuracy_rows.tex": "ce053ea0f177d5d4080d28481b62591a651661a732f42b5019ece39d14cc87a0",
+    "tables\\efficiency_rows.tex": "27dcae5d72cb05b40d2cc1ee97a4c417b5a723462ac821b8860ef1b3338b5b3a"
+  },
+  "command": "latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex",
+  "visual_review": "All 19 rendered pages inspected; label margins and code pagination corrected",
+  "warnings": [],
+  "embedded_fonts": {
+    "/JRYMRO+SimSun": true,
+    "/JGUKHG+LMRoman17-Regular": true,
+    "/NGTUOI+SimHei": true,
+    "/JHLEDX+LMRoman10-Regular": true,
+    "/SHLWCH+LMRoman12-Regular": true,
+    "/REENYM+LMRoman12-Bold": true,
+    "/HKPYOM+CMR12": true,
+    "/EJIASI+CMSY10": true,
+    "/CMCZSU+CMMI12": true,
+    "/PYLHPM+CMMI8": true,
+    "/CDVTTC+CMEX10": true,
+    "/GSXJFF+LMRoman8-Regular": true,
+    "/IHDCWL+LMRoman6-Regular": true,
+    "/QWQMXK+CMR8": true,
+    "/YBQRHU+LMRoman10-Bold": true,
+    "/WUDZON+CMR10": true,
+    "/RIRSKF+CMMI6": true,
+    "/VEQQKW+LMMono12-Regular": true,
+    "/HRPECV+CMSY8": true,
+    "/RQXYOW+FangSong": true,
+    "/GTVRJV+LMMono10-Regular": true,
+    "/ULOPNU+CMMI10": true
+  }
+}

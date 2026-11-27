@@ -1,0 +1,117 @@
+\section{算法理论介绍}
+\subsection{监督学习、数据划分与标准化}
+MNIST 分类属于监督学习：训练样本 $(x_i,y_i)$ 同时包含图像与类别标签，网络学习从图像到类别的映射\cite{mnist}。训练集参与梯度更新，验证集用于选择检查点与校准配置，测试集在方法冻结后用于最终比较。这种分工使训练拟合程度、模型选择和最终效果有明确依据。
+
+一次 batch 是一次更新使用的一组样本；一个 epoch 表示遍历一次训练集。本实验将像素除以 255，并采用训练集像素均值 $\mu$ 和总体标准差 $\sigma$ 标准化：
+\begin{equation}
+\widetilde{x}=(x/255-\mu)/\sigma.
+\end{equation}
+其余数据使用同一组统计量。归一化改变输入的数值尺度，有助于优化器在各批次中保持稳定的更新幅度。
+
+\subsection{CNN 的构造与前向计算}
+卷积层的局部感受野限制每次计算观察的空间区域；权重共享让同一卷积核在整张图像上检测相似模式。不同输出通道对应不同特征响应。设输入通道数为 $C_{\mathrm{in}}$、输出通道数为 $C_{\mathrm{out}}$、卷积核大小为 $K$，单个输出为
+\begin{equation}
+u_{o,h,w}=b_o+\sum_{c=1}^{C_{\mathrm{in}}}\sum_{a=1}^{K}\sum_{b=1}^{K}W_{o,c,a,b}x_{c,h+a,w+b},
+\end{equation}
+其中 $b_o$ 是偏置。上式省略了边界处的补零索引。步长 stride 决定窗口移动距离，padding 决定边界补零，膨胀率为 1 时，输出边长为
+\begin{equation}
+H_{\mathrm{out}}=\left\lfloor\frac{H_{\mathrm{in}}+2P-K}{S}\right\rfloor+1.
+\end{equation}
+本实验采用 $K=3,S=1,P=1$，因此卷积保持空间尺寸。ReLU 激活函数 $\max(0,u)$ 引入非线性，并使非正响应为零。$2\times2$ 最大池化保留局部最大响应，将边长减半，降低后续计算规模。Flatten 按固定顺序展平特征张量；全连接层执行 $z=Wh+b$，将提取的空间特征组合为类别分数。
+
+\begin{table}[htbp]\centering\small
+\caption{基础 CNN 结构及参数量}\label{tab:architecture}
+\begin{tabular}{llllr}\toprule
+层 & 配置 & 输出尺寸 & 激活/操作 & 参数量\\\midrule
+Conv1 & $1\to16$, $3\times3$ & $16\times28\times28$ & ReLU & 160\\
+Pool1 & $2\times2$, stride 2 & $16\times14\times14$ & 最大池化 & 0\\
+Conv2 & $16\to32$, $3\times3$ & $32\times14\times14$ & ReLU & 4,640\\
+Pool2 & $2\times2$, stride 2 & $32\times7\times7$ & 最大池化 & 0\\
+Flatten & 展平 & 1,568 & 维度变换 & 0\\
+FC1 & $1568\to128$ & 128 & ReLU、Dropout & 200,832\\
+FC2 & $128\to10$ & 10 & logits & 1,290\\\midrule
+合计 &&&&206,922\\\bottomrule
+\end{tabular}
+\end{table}
+
+如表\ref{tab:architecture}，网络包含两层卷积和两层全连接。Dropout 不带参数。卷积与全连接参数量分别为
+\begin{equation}
+P_{\mathrm{conv}}=C_{\mathrm{out}}(C_{\mathrm{in}}K^2+1),\qquad
+P_{\mathrm{linear}}=n_{\mathrm{out}}(n_{\mathrm{in}}+1),
+\end{equation}
+加一项对应偏置。网络没有 BatchNorm，便于观察剪枝与量化本身的影响。
+
+\subsection{分类损失、反向传播与 Adam}
+最后一层输出 $z_k$ 称为 logits，是尚未归一化的类别分数。Softmax 将其转换为类别概率，预测取概率或 logits 最大的类别：
+\begin{equation}
+p_k=\frac{\exp z_k}{\sum_{j=0}^{9}\exp z_j},\qquad \widehat y=\arg\max_k z_k.
+\end{equation}
+交叉熵惩罚真实类别概率过低的预测，小批量平均损失为
+\begin{equation}
+\mathcal L=-\frac1N\sum_{i=1}^{N}\log p_{i,y_i}.
+\end{equation}
+实现时直接将 logits 传给 \texttt{CrossEntropyLoss}，内部完成稳定的对数概率计算。梯度由损失对各参数的偏导数组成，表示参数变化对损失的局部影响。反向传播利用链式法则从损失向前计算各参数梯度，PyTorch 自动微分记录前向计算关系并自动求导。小批量更新通过一部分样本估计整体损失梯度。
+
+Adam 根据梯度的一阶、二阶矩估计调整各参数的步幅\cite{adam}。令 $g_t$ 为第 $t$ 次梯度，
+\begin{align}
+m_t&=\beta_1m_{t-1}+(1-\beta_1)g_t,&
+v_t&=\beta_2v_{t-1}+(1-\beta_2)g_t^2,\\
+\widehat m_t&=m_t/(1-\beta_1^t),&
+\widehat v_t&=v_t/(1-\beta_2^t),\\
+\theta_t&=\theta_{t-1}-\eta_t\widehat m_t/(\sqrt{\widehat v_t}+\epsilon).
+\end{align}
+偏差修正补偿初始矩估计为零的影响。采用 $\beta_1=0.9,\beta_2=0.999,\epsilon=10^{-8}$。学习率 $\eta_t$ 控制整体更新幅度；StepLR 每经过规定 epoch 将学习率乘以衰减系数，使后期更新更细。
+
+\subsection{Dropout 与泛化}
+过拟合表现为模型继续改善训练拟合，但验证表现改善较少甚至变差。泛化是模型对未参与更新样本的预测能力。本实验使用相同模式下的训练评估子集与验证集准确率差作为拟合差距的描述。
+
+Dropout 在训练时对隐藏激活独立采样 Bernoulli 掩码\cite{dropout}：
+\begin{equation}
+\widetilde h_j=\frac{m_jh_j}{1-p},\qquad m_j\sim\operatorname{Bernoulli}(1-p).
+\end{equation}
+除以 $1-p$ 保持激活期望。本实验在 FC1 的 ReLU 后使用 $p=0.5$。训练模式启用随机失活，\texttt{eval()} 模式关闭失活并保留全部特征。它约束训练期的特征依赖，部署时参数形状不变，因此不能将其称为永久删去了一半权重。训练在线损失受随机掩码影响，拟合曲线则统一在关闭 Dropout 的评估模式下计算。
+
+\subsection{非结构化剪枝与结构化剪枝}
+幅值剪枝以权重绝对值作为重要性近似，小幅值权重被优先删除。全局剪枝将各层候选权重放在一起排序；逐层剪枝分别在每层确定数量。非结构化剪枝使用二值掩码 $M$，使有效权重为
+\begin{equation}
+W_{\mathrm{eff}}=W_{\mathrm{orig}}\odot M,\qquad
+\rho=1-\frac{\#\{W_{\mathrm{eff}}\ne0\}}{\#W_{\mathrm{eff}}}.
+\end{equation}
+其中 $\rho$ 是权重稀疏率，bias 不参与剪枝。微调期间掩码保持不变，梯度对被屏蔽元素的有效贡献为零；部署时将零值固化并移除训练用掩码\cite{prune}。权重槽位仍存在，标准密集运算仍按原尺寸执行。
+
+结构化剪枝直接删除输出通道或隐藏单元。某输出通道的重要性定义为其权重绝对值之和 $s_o=\sum_{c,a,b}|W_{o,c,a,b}|$。本实验对每个目标层独立排序，删除最低的指定比例。删去 Conv1 输出通道时，同时删除 Conv2 的相应输入通道；删去 Conv2 输出通道时，同时删除 Flatten 后 FC1 对应的 49 列；删去 FC1 输出单元时，同时删除 FC2 的相应输入列。依赖图将这些关联操作作为一组完成\cite{tp}。
+
+25\% 和 50\% 的结构化裁剪分别得到 $(C_1,C_2,H)=(12,24,96)$ 和 $(8,16,64)$。这里比例指每层输出单元减少率，整个模型的参数减少率需根据新形状另算。微调是从保留权重继续进行少量训练，以补偿删减带来的特征变化。C 组保留原结构并采用相同额外训练预算，用于识别恢复效果中额外训练的贡献。
+
+\subsection{INT8 静态训练后量化}
+FP32 用 32 位浮点数表示，INT8 使用 8 位整数容器表示离散值。仿射量化通过尺度 $s>0$、整数零点 $z$ 将实数映射到整数范围；$s$ 决定相邻量化级的实数间距，$z$ 表示实数零在整数域中的位置：
+\begin{equation}
+q=\operatorname{clamp}\left(\operatorname{round}(x/s)+z,q_{\min},q_{\max}\right),\qquad
+\widehat x=s(q-z).
+\end{equation}
+舍入将数值映射到最近量化级，截断将超出范围的值限制在端点；两者都会产生量化误差。对称量化使用围绕零点的尺度，非对称量化还调节零点以适应偏斜分布。逐张量量化共用一组参数，逐通道量化为不同输出通道分别设置尺度，更适合各通道幅值差别明显的权重。
+
+本实验采用静态训练后量化 PTQ：完成 FP32 训练后，用固定训练校准样本前向统计激活分布，不更新梯度。observer 负责收集数值范围或直方图，随后转换为量化算子\cite{quant}。相对地，QAT 在训练中模拟量化误差并更新参数；Brevitas 支持这些研究流程\cite{brevitas}，本次作业选择 PTQ 完成量化要求。
+
+权重按输出通道量化为有符号 qint8，激活按张量量化为 quint8。所选 x86 默认配置使用 reduced range，激活以 8 位存储但有效量化级数受限。卷积和线性层执行整数运算，累加采用更宽的整数精度，bias 和输入输出边界可以保留浮点。算子融合将支持的 Conv/ReLU 或 Linear/ReLU 组合起来，减少中间操作；backend config 则约束具体 CPU 后端支持的模式与数据类型。输入量化、输出反量化也属于真实推理开销。
+
+组合模型先结构化剪枝并微调，再校准并量化。该顺序让校准统计对应最终紧凑网络。量化降低每个值的表示开销，结构化剪枝减少值与运算的数量，二者的实际收益通过实测确定。
+
+\subsection{效果与效率指标}
+准确率是正确样本比例。对类别 $k$，precision、recall 和 F1 分别为
+\begin{equation}
+P_k=\frac{TP_k}{TP_k+FP_k},\quad R_k=\frac{TP_k}{TP_k+FN_k},\quad
+F1_k=\frac{2P_kR_k}{P_k+R_k}.
+\end{equation}
+其中 $TP_k$ 是类别 $k$ 被正确预测的样本数，$FP_k$ 是其他类别被误判为 $k$ 的数量，$FN_k$ 是类别 $k$ 被误判为其他类别的数量；分母为零时按实现约定记为零。macro-F1 对十个类别的 F1 等权平均。混淆矩阵行表示真实类别、列表示预测类别，非对角元素直接展示混淆。测试交叉熵衡量真实类别概率的质量；即使预测类别相同，概率分布也可能不同。
+
+重复实验使用三个训练种子，均值与样本标准差为
+\begin{equation}
+\bar x=\frac1n\sum_{i=1}^{n}x_i,\qquad
+s_x=\sqrt{\frac1{n-1}\sum_{i=1}^{n}(x_i-\bar x)^2}.
+\end{equation}
+方法差值按相同种子配对计算。准确率从 99\% 变到 98.5\% 是降低 0.5 个百分点（pp）。本实验将 0.5 pp 作为自定的低损失筛选线，不作为课程评分标准。
+
+参数槽位总量与有效非零权重数分别统计；一次乘法和累加计为一个 MAC，卷积 MAC 数为 $H_{\mathrm{out}}W_{\mathrm{out}}C_{\mathrm{out}}C_{\mathrm{in}}K^2$，线性层为 $n_{\mathrm{in}}n_{\mathrm{out}}$。基础网络为 1,218,048 MACs。量化不改变相同结构的 MAC 数，改变的是运算位宽。
+
+文件压缩倍数为基线部署文件字节数与当前文件字节数之比。CPU 延迟表示一次 batch 前向的耗时，吞吐率为 batch 大小除以耗时，加速比为基线延迟除以当前延迟。预热用于避开首次初始化开销；重复计时取排序后居中的中位数，并使用第 75 百分位数与第 25 百分位数之差，即四分位距 IQR，描述波动\cite{bench}。batch=128 的每图平均成本与 batch=1 请求延迟分别报告。

@@ -1,0 +1,160 @@
+{
+  "samples": 1024,
+  "backend": "x86",
+  "default_results": [
+    {
+      "seed": 42,
+      "parent": "B",
+      "name": "Q-B",
+      "parent_val": {
+        "accuracy": 99.01,
+        "loss": 0.03239929720237851,
+        "macro_f1": 0.9900826279872165,
+        "samples": 10000
+      },
+      "val": {
+        "accuracy": 99.03,
+        "loss": 0.03259627506844699,
+        "macro_f1": 0.9902712060125758,
+        "samples": 10000
+      }
+    },
+    {
+      "seed": 42,
+      "parent": "S25-FT",
+      "name": "Q-S25",
+      "parent_val": {
+        "accuracy": 99.13,
+        "loss": 0.03147156168445945,
+        "macro_f1": 0.9912586018873739,
+        "samples": 10000
+      },
+      "val": {
+        "accuracy": 99.09,
+        "loss": 0.03188088350407779,
+        "macro_f1": 0.9908493905178691,
+        "samples": 10000
+      }
+    },
+    {
+      "seed": 42,
+      "parent": "S50-FT",
+      "name": "Q-S50",
+      "parent_val": {
+        "accuracy": 98.78,
+        "loss": 0.04252450065165758,
+        "macro_f1": 0.9877254399496274,
+        "samples": 10000
+      },
+      "val": {
+        "accuracy": 98.77,
+        "loss": 0.04284514933973551,
+        "macro_f1": 0.987630203894924,
+        "samples": 10000
+      }
+    },
+    {
+      "seed": 2026,
+      "parent": "B",
+      "name": "Q-B",
+      "parent_val": {
+        "accuracy": 99.11,
+        "loss": 0.032212741264980284,
+        "macro_f1": 0.9910449701495507,
+        "samples": 10000
+      },
+      "val": {
+        "accuracy": 99.06,
+        "loss": 0.03226111664418131,
+        "macro_f1": 0.9905423362473865,
+        "samples": 10000
+      }
+    },
+    {
+      "seed": 2026,
+      "parent": "S25-FT",
+      "name": "Q-S25",
+      "parent_val": {
+        "accuracy": 99.05,
+        "loss": 0.03125609600041061,
+        "macro_f1": 0.9904805393500802,
+        "samples": 10000
+      },
+      "val": {
+        "accuracy": 99.03,
+        "loss": 0.03121511162314564,
+        "macro_f1": 0.9902861948524972,
+        "samples": 10000
+      }
+    },
+    {
+      "seed": 2026,
+      "parent": "S50-FT",
+      "name": "Q-S50",
+      "parent_val": {
+        "accuracy": 98.64,
+        "loss": 0.043703769955039024,
+        "macro_f1": 0.9863449575099208,
+        "samples": 10000
+      },
+      "val": {
+        "accuracy": 98.63,
+        "loss": 0.04396659202054143,
+        "macro_f1": 0.9862348655297122,
+        "samples": 10000
+      }
+    },
+    {
+      "seed": 3407,
+      "parent": "B",
+      "name": "Q-B",
+      "parent_val": {
+        "accuracy": 99.01,
+        "loss": 0.03247583596017212,
+        "macro_f1": 0.990053520157279,
+        "samples": 10000
+      },
+      "val": {
+        "accuracy": 99.0,
+        "loss": 0.03252960945218802,
+        "macro_f1": 0.9899401118396771,
+        "samples": 10000
+      }
+    },
+    {
+      "seed": 3407,
+      "parent": "S25-FT",
+      "name": "Q-S25",
+      "parent_val": {
+        "accuracy": 99.08,
+        "loss": 0.0317841504484415,
+        "macro_f1": 0.9907458527774674,
+        "samples": 10000
+      },
+      "val": {
+        "accuracy": 99.06,
+        "loss": 0.03198202546667308,
+        "macro_f1": 0.9905479970108741,
+        "samples": 10000
+      }
+    },
+    {
+      "seed": 3407,
+      "parent": "S50-FT",
+      "name": "Q-S50",
+      "parent_val": {
+        "accuracy": 98.69,
+        "loss": 0.047185761487483976,
+        "macro_f1": 0.9868077856418646,
+        "samples": 10000
+      },
+      "val": {
+        "accuracy": 98.71,
+        "loss": 0.04714140376448631,
+        "macro_f1": 0.9870187591657205,
+        "samples": 10000
+      }
+    }
+  ],
+  "alternative_results": []
+}

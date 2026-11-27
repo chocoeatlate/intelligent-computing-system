@@ -1,0 +1,128 @@
+[
+  {
+    "experiment_id": "C",
+    "seed": 42,
+    "epoch": 3,
+    "val_accuracy": 99.11,
+    "test_accuracy": 99.12
+  },
+  {
+    "experiment_id": "U50-FT",
+    "seed": 42,
+    "epoch": 3,
+    "val_accuracy": 99.17,
+    "test_accuracy": 99.18
+  },
+  {
+    "experiment_id": "U80-FT",
+    "seed": 42,
+    "epoch": 3,
+    "val_accuracy": 99.08,
+    "test_accuracy": 99.16
+  },
+  {
+    "experiment_id": "U90-FT",
+    "seed": 42,
+    "epoch": 3,
+    "val_accuracy": 98.96,
+    "test_accuracy": 98.97
+  },
+  {
+    "experiment_id": "S25-FT",
+    "seed": 42,
+    "epoch": 3,
+    "val_accuracy": 99.0,
+    "test_accuracy": 99.12
+  },
+  {
+    "experiment_id": "S50-FT",
+    "seed": 42,
+    "epoch": 3,
+    "val_accuracy": 98.78,
+    "test_accuracy": 98.9
+  },
+  {
+    "experiment_id": "C",
+    "seed": 2026,
+    "epoch": 3,
+    "val_accuracy": 99.17,
+    "test_accuracy": 99.01
+  },
+  {
+    "experiment_id": "U50-FT",
+    "seed": 2026,
+    "epoch": 3,
+    "val_accuracy": 99.14,
+    "test_accuracy": 99.01
+  },
+  {
+    "experiment_id": "U80-FT",
+    "seed": 2026,
+    "epoch": 3,
+    "val_accuracy": 99.11,
+    "test_accuracy": 99.04
+  },
+  {
+    "experiment_id": "U90-FT",
+    "seed": 2026,
+    "epoch": 3,
+    "val_accuracy": 99.04,
+    "test_accuracy": 98.94
+  },
+  {
+    "experiment_id": "S25-FT",
+    "seed": 2026,
+    "epoch": 3,
+    "val_accuracy": 99.05,
+    "test_accuracy": 99.02
+  },
+  {
+    "experiment_id": "S50-FT",
+    "seed": 2026,
+    "epoch": 3,
+    "val_accuracy": 98.64,
+    "test_accuracy": 98.64
+  },
+  {
+    "experiment_id": "C",
+    "seed": 3407,
+    "epoch": 3,
+    "val_accuracy": 99.07,
+    "test_accuracy": 99.06
+  },
+  {
+    "experiment_id": "U50-FT",
+    "seed": 3407,
+    "epoch": 3,
+    "val_accuracy": 99.06,
+    "test_accuracy": 99.04
+  },
+  {
+    "experiment_id": "U80-FT",
+    "seed": 3407,
+    "epoch": 3,
+    "val_accuracy": 99.12,
+    "test_accuracy": 99.1
+  },
+  {
+    "experiment_id": "U90-FT",
+    "seed": 3407,
+    "epoch": 3,
+    "val_accuracy": 98.93,
+    "test_accuracy": 98.98
+  },
+  {
+    "experiment_id": "S25-FT",
+    "seed": 3407,
+    "epoch": 3,
+    "val_accuracy": 99.08,
+    "test_accuracy": 99.08
+  },
+  {
+    "experiment_id": "S50-FT",
+    "seed": 3407,
+    "epoch": 3,
+    "val_accuracy": 98.69,
+    "test_accuracy": 98.7
+  }
+]

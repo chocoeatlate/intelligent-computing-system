@@ -9,6 +9,6 @@ shutil.copy2(r/'data/splits.json',o/'evidence/splits.json')
 shutil.copy2(r/'results/training_budget.json',o/'evidence/training_budget.json')
 for name in ['error_analysis.json','fixed_budget.json','report_summary.json','summary.csv','selection.json','environment.json','verification.json','smoke.json','calibration_selection.json','layer_sparsity.csv','data_profile.json']:
  shutil.copy2(r/'results'/name,o/'evidence'/name)
-files={str(p.relative_to(o)):hashlib.sha256(p.read_bytes()).hexdigest() for p in o.rglob('*') if p.is_file()}
+files={str(p.relative_to(o)):hashlib.sha256(p.read_bytes()).hexdigest() for p in o.rglob('*') if p.is_file() and p.name!='SHA256.json'}
 (o/'evidence/SHA256.json').write_text(json.dumps(files,indent=2))
 print('REPORT BUNDLE:',o)
