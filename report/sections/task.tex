@@ -10,4 +10,7 @@
 
 实验以 FP32 模型 B 为基线，另训练 Dropout 模型 D，并设置继续训练对照 C，用来比较额外训练本身带来的变化。非结构化剪枝选取 50\%、80\%、90\% 三个比例，结构化剪枝选取 25\% 和 50\% 两个比例，各自记录剪枝后和微调后的结果。随后对 B 及两种结构化微调模型进行 INT8 静态训练后量化。各分支从同一基线出发，使用相同的数据划分，最后统一比较准确率、文件大小、参数量、乘加运算量和 CPU 推理开销。
 
-实验使用 Torch-Pruning 分析层间依赖并完成结构化剪枝，使用 PyTorch 的量化接口完成 INT8 静态训练后量化。程序以 Python 编写，主要使用 PyTorch、torchvision、NumPy 和 Matplotlib 等库。实验在学校课题组的服务器上完成。
+实验使用 Torch-Pruning 分析层间依赖并完成结构化剪枝，使用 PyTorch 的量化接口完成 INT8 静态训练后量化。程序以 Python 编写，主要使用 PyTorch、torchvision、NumPy 和 Matplotlib 等库。实验在学校课题组的服务器上完成，CPU 型号为 Intel Xeon Platinum 8352V，GPU 型号为 NVIDIA GeForce RTX 4090。
+
+\par\vspace{\baselineskip}
+{\small\noindent 项目 GitHub 仓库：\url{https://github.com/chocoeatlate/intelligent-computing-system}\par}

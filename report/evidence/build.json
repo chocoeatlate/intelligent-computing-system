@@ -1,12 +1,12 @@
 {
   "revision_date": "2026-11-29",
   "pages": 18,
-  "pdf_sha256": "539bf03875213f5374dabec0b0fcfec7cd725e7c411d3cb62042da1e3beb461f",
+  "pdf_sha256": "ee08f79731fbae340ad21e3fff160dd079959e55f01efd6e14daaef6d2418a7e",
   "source_sha256": {
     "main.tex": "228dcaf5d8d630af502d965be1dde8f564734203dc4abe6f4918f31b2ff98130",
     "sections\\implementation.tex": "64667a0377c26b491804fa708ae06b41b9099511e362e5a74a134a47c6bed791",
     "sections\\results.tex": "9bec96675e548e903a8bbcde76e41b8aac551b1f32c302566d52dae37329a03a",
-    "sections\\task.tex": "0bcb5f869938ab962db5f78a07d49e2c24bb62eb59b98c9ddea2727ea946f04e",
+    "sections\\task.tex": "a38dede8db74101be128a49be2dd37b71204858ef335aa63d5dfaba4f4393e28",
     "sections\\theory.tex": "e45e709ae0784a6541015052cc086d2b060c434e3768942c9cc913ee9d75f6be",
     "sections\\views.tex": "b705fad8d7cf916f83e6e048ed9ce75853543e7ee7d4286352f2f2d35831830f",
     "tables\\accuracy_rows.tex": "ce053ea0f177d5d4080d28481b62591a651661a732f42b5019ece39d14cc87a0",
@@ -19,19 +19,19 @@
     "/JHLEDX+LMRoman10-Bold": true,
     "/SHLWCH+LMRoman10-Regular": true,
     "/REENYM+LMRoman12-Bold": true,
+    "/GSXJFF+LMMono10-Regular": true,
     "/GTVRJV+CMR12": true,
     "/HKPYOM+CMMI12": true,
     "/EJIASI+CMMI8": true,
     "/CMCZSU+CMSY10": true,
     "/PYLHPM+CMEX10": true,
-    "/GSXJFF+LMRoman8-Regular": true,
-    "/IHDCWL+LMRoman6-Regular": true,
+    "/IHDCWL+LMRoman8-Regular": true,
+    "/YBQRHU+LMRoman6-Regular": true,
     "/CDVTTC+CMR8": true,
     "/QWQMXK+CMSY8": true,
     "/WUDZON+CMR10": true,
     "/RIRSKF+CMMI6": true,
-    "/YBQRHU+LMMono12-Regular": true,
-    "/VEQQKW+LMMono10-Regular": true,
+    "/VEQQKW+LMMono12-Regular": true,
     "/RQXYOW+FangSong": true,
     "/HRPECV+CMMI10": true
   },
@@ -42,6 +42,6 @@
     "college": "软件工程学院"
   },
   "command": "latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex",
-  "visual_review": "Section 5.3 heading updated exactly as requested; revised reflection page rendered and inspected, no overflow or overlap",
+  "visual_review": "CPU/GPU models appended to section 1.2; clickable GitHub URL placed on a separate line before theory with blank-line spacing; first content page and full pagination reviewed",
   "warnings": []
 }
