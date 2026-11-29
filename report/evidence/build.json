@@ -1,12 +1,12 @@
 {
   "revision_date": "2026-11-29",
   "pages": 19,
-  "pdf_sha256": "e8b6183a5fa7b09221bf0b320566857d401926afacd0e6bbf2a6bd053ed9909d",
+  "pdf_sha256": "0ae56521b0555f755ce3f6ff82cbb0dda9dc0cde795b88612e18a361bf050e2a",
   "source_sha256": {
     "main.tex": "228dcaf5d8d630af502d965be1dde8f564734203dc4abe6f4918f31b2ff98130",
     "sections\\implementation.tex": "1c85062b9dc1a020af956a8971b9c4aa53559ee3ee27c339c9b6eb07a70d5562",
     "sections\\results.tex": "0fcddd8e7ef17c25a714c98abc2c7a5eeefbbc4dd1b263c96657de51acc9b631",
-    "sections\\task.tex": "77776bd0031c600e670f5121a7b64da9fb4c9ee1b807dddc41aa04b9be8de2cd",
+    "sections\\task.tex": "a7ba2363e29b370704ffe6fd82a9ea4ac447bcff23d70797a68936b2fd34eff5",
     "sections\\theory.tex": "8f4dbb0cb9ca63700c5f70dcf805ab8010f873c0f7cc38a225bf4f61e444d2e5",
     "sections\\views.tex": "f4ad996e570d57ec108f680bdf98a772178001293b0fd0d676a031a09c3efc98",
     "tables\\accuracy_rows.tex": "ce053ea0f177d5d4080d28481b62591a651661a732f42b5019ece39d14cc87a0",
@@ -19,18 +19,18 @@
     "/JHLEDX+LMRoman10-Bold": true,
     "/SHLWCH+LMRoman10-Regular": true,
     "/REENYM+LMRoman12-Bold": true,
-    "/GSXJFF+LMMono12-Regular": true,
     "/GTVRJV+CMR12": true,
     "/HKPYOM+CMMI12": true,
     "/EJIASI+CMMI8": true,
     "/CMCZSU+CMSY10": true,
     "/PYLHPM+CMEX10": true,
-    "/IHDCWL+LMRoman8-Regular": true,
-    "/YBQRHU+LMRoman6-Regular": true,
+    "/GSXJFF+LMRoman8-Regular": true,
+    "/IHDCWL+LMRoman6-Regular": true,
     "/CDVTTC+CMR8": true,
     "/QWQMXK+CMSY8": true,
     "/WUDZON+CMR10": true,
     "/RIRSKF+CMMI6": true,
+    "/YBQRHU+LMMono12-Regular": true,
     "/VEQQKW+LMMono10-Regular": true,
     "/RQXYOW+FangSong": true,
     "/HRPECV+CMMI10": true
@@ -42,6 +42,6 @@
     "college": "软件工程学院"
   },
   "command": "latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex",
-  "visual_review": "All 19 rendered pages inspected; actual experimental tools and their functions introduced in section 1.2; section 3.2 retains dependency versions and data preparation",
+  "visual_review": "All 19 rendered pages inspected; section 1.2 briefly describes pruning and quantization tools, with auxiliary Python libraries listed in one sentence",
   "warnings": []
 }

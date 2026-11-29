@@ -10,4 +10,4 @@
 
 本实验先建立 FP32 基线 B，再设置 Dropout 对照 D、相同微调预算的继续训练对照 C，实施 50\%、80\%、90\% 非结构化剪枝和 25\%、50\% 结构化剪枝。各剪枝模型分别记录即时效果与微调结果。最后对 B 和两种结构化微调模型做 INT8 静态训练后量化，分析单独量化与组合压缩。判断依据包括分类准确率、模型大小、结构参数量、乘加运算数量和相同条件下的 CPU 推理开销。
 
-实验使用 Python 编写程序，由 conda 管理依赖环境。PyTorch 用于构建和训练 CNN、实施非结构化剪枝及 INT8 静态训练后量化；torchvision 用于下载和读取 MNIST；Torch-Pruning 用于分析层间依赖并完成结构化剪枝。NumPy 用于数据索引处理与结果统计，Matplotlib 用于绘制训练曲线和实验结果图，\texttt{torch.utils.benchmark} 用于测量推理耗时。报告使用 LaTeX 编写，由 XeLaTeX 编译。实验在学校课题组的服务器上完成。
+实验使用 Torch-Pruning 分析层间依赖并完成结构化剪枝，使用 PyTorch 的量化接口完成 INT8 静态训练后量化。程序以 Python 编写，主要使用 PyTorch、torchvision、NumPy 和 Matplotlib 等库。实验在学校课题组的服务器上完成。
