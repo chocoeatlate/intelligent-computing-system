@@ -1,6 +1,6 @@
 \section{代码介绍与实验过程}
-\subsection{服务器工程与本地报告分工}
-实验根目录为服务器上的 \texttt{/mnt/sdb/xy/智能计算系统}。代码、数据、模型与原始结果均在服务器生成；本地仅保存计划和 LaTeX 报告及其引用的图表摘要。项目 README 说明实验内容、目录结构、环境和复现入口。
+\subsection{代码组织与功能划分}
+代码按网络定义、数据处理、训练与剪枝、量化、性能测量和结果汇总划分模块。项目 README 说明实验内容、目录结构、依赖环境和复现入口。
 
 \begin{table}[htbp]\centering\small
 \caption{主要代码模块及职责}\label{tab:modules}
@@ -9,23 +9,23 @@
 \texttt{src/model.py} & 可变通道 SmallCNN、逻辑结构和 MACs 统计\\
 \texttt{src/common.py} & MNIST 下载、分层索引、归一化、随机状态、统一分类指标\\
 \texttt{src/training.py} & 基线/Dropout/继续训练、两类剪枝、微调与 FP32 部署导出\\
-\texttt{src/quantization.py} & x86 PTQ、量化覆盖审计、FP32/INT8 统一重载\\
+\texttt{src/quantization.py} & x86 PTQ、量化权重检查、FP32/INT8 统一重载\\
 \texttt{src/benchmark.py} & 单线程、两个 batch 条件、重复 CPU 计时\\
 \texttt{src/summarize.py} & 跨种子统计、报告表格、曲线和错误分析图\\
 \texttt{src/run.py} & 分阶段执行、冒烟检查、统一验证/测试和独立进程重载检查\\
-\texttt{scripts/run\_all.sh} & 单 GPU 选择、阶段串行调度、任务锁和退出状态\\\bottomrule
+\texttt{scripts/run\_all.sh} & 按阶段依次执行训练、压缩、评测与结果汇总\\\bottomrule
 \end{tabular}
 \end{table}
 
 目录按用途分类：\texttt{data/} 保存 MNIST 与索引，\texttt{runs/方法/种子/} 保存训练历史、检查点、预测与指标，\texttt{artifacts/种子/} 保存部署模型，\texttt{results/} 保存汇总及原始计时，\texttt{logs/} 保存运行记录。训练检查点与部署文件分开，测量模型大小时不计入优化器或训练掩码。精确依赖写入 \texttt{requirements-lock.txt}，conda 安装目录和缓存可按脚本重建。
 
 \subsection{环境与数据准备}
-项目采用独立 conda prefix，Python 3.11、PyTorch 2.5.1 + cu121、torchvision 0.20.1、Torch-Pruning 1.5.1。服务器具有 RTX 4090 GPU 和双路 Xeon Platinum 8352V CPU。只选择一张空闲 GPU 训练，通过 \texttt{CUDA\_VISIBLE\_DEVICES} 映射为程序中的 \texttt{cuda:0}；量化、最终分类评估和计时在 CPU 上执行。
+项目使用 conda 管理独立环境，Python 3.11 编写实验程序。PyTorch 2.5.1 用于构建 CNN、自动求导、训练和 INT8 静态训练后量化；torchvision 0.20.1 用于下载和读取 MNIST；Torch-Pruning 1.5.1 用于分析层间依赖并删除通道与隐藏单元。NumPy 用于处理数据索引和统计结果，Matplotlib 用于绘制训练曲线、压缩效果图和分类错误样例，\texttt{torch.utils.benchmark} 用于测量推理耗时。量化、最终分类评估和计时均在 CPU 上执行，报告使用 LaTeX 编写并由 XeLaTeX 编译。
 
 实验使用完整的 MNIST 数据集，包括 60,000 张官方训练图像和 10,000 张官方测试图像。以种子 20261127 将官方训练集分层划分为 50,000 张训练和 10,000 张验证，官方测试集保持独立。分层划分使每类比例接近原始数据。另从训练集中固定抽取 1,024 张校准图像，以及 10,000 张用于评估训练拟合的子集；网络训练使用全部 50,000 张训练图像。所有方法共享同一数据划分和标准化统计量。图\ref{fig:samples} 展示每类两张固定训练图像。
 \fig[0.98]{mnist_samples}{MNIST 训练图像样例，每列对应一个数字类别。灰度图像保留不同书写风格。}{fig:samples}
 
-训练种子为 42、2026、3407。Python、NumPy、torch 和 CUDA 的随机状态统一设置；B 与 D 从同一初始权重开始，各 epoch 的数据打乱使用独立 generator，避免 Dropout 改变其他对照组的样本顺序。训练关闭 TF32 与 AMP，启用确定性计算。检查点按完整 epoch 保存，恢复时还原优化器、调度器和随机状态。
+训练种子为 42、2026、3407。Python、NumPy 和 PyTorch 的随机状态统一设置；B 与 D 从同一初始权重开始，各 epoch 的数据打乱使用独立 generator，避免 Dropout 改变其他对照组的样本顺序。训练采用 FP32 精度并启用确定性计算，每轮保存模型参数、优化器状态、学习率调度器状态和随机状态。
 
 \subsection{模型和训练循环}
 SmallCNN 的前向结构可写为：
@@ -97,14 +97,9 @@ quantized = convert_fx(observed, backend_config=backend)
 \end{minipage}
 转换后的两层卷积和两层全连接使用 INT8 权重，模块记录其形状、qscheme 和尺度/零点。部署文件保存结构配置和 state\_dict；INT8 重载先构造同一转换图，再载入量化状态。
 
-模型选择只使用验证集。固定配置后，各状态完整遍历官方测试集，按样本数加权计算交叉熵，保存真值、预测与置信度。CPU 性能测量固定单线程和一个 NUMA 节点的物理核。NUMA 指不同 CPU 插槽连接各自的内存，跨节点访问开销可能不同；绑定亲和性让全部模型由同一核、同一节点处理。测量使用预先标准化好的输入，输入输出量化边界仍计入时间。batch 为 1 和 128，分别预热 50 次，执行五轮至少一秒的自适应计时，保存原始 measurement 和每次调用的中位耗时。项目训练任务结束后再串行计时。
+模型选择只使用验证集。固定配置后，各状态完整遍历官方测试集，按样本数加权计算交叉熵，保存真值、预测与置信度。CPU 性能测量固定为单线程，并让所有模型在同一计算核心上运行。测量使用预先标准化好的输入，输入输出量化边界仍计入时间。batch 为 1 和 128，分别预热 50 次，执行五轮至少一秒的自适应计时，保存原始 measurement 和每次调用的中位耗时。全部训练结束后依次测量各模型，保持比较条件一致。
 
 若组内计时的 IQR/中位数超过 10\%，按计划额外执行一组五轮测量，保留两组原始记录并采用复测组汇总，不根据是否出现加速反复选择结果。
 
-复现入口如下，GPU 编号应按实际资源选择：
-\begin{lstlisting}[language=bash]
-bash scripts/setup.sh
-bash scripts/run_all.sh --gpu 1 --resume
-\end{lstlisting}
-tmux 保持远程任务，分阶段日志与退出状态便于检查。最终图表、汇总表和精简证据通过导出脚本回传，本地用 XeLaTeX 编译报告。
+实验由 \texttt{scripts/setup.sh} 安装依赖，通过 \texttt{scripts/run\_all.sh} 依次执行基线与 Dropout 训练、剪枝微调、量化、统一评测和结果汇总。\texttt{src/summarize.py} 将三个种子的结果整理为表格和图像，供报告引用；完整运行指令见项目 README。
 
