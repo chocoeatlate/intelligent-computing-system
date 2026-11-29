@@ -1,14 +1,14 @@
 {
   "revision_date": "2026-11-29",
   "pages": 18,
-  "pdf_sha256": "d2fa4d69af3edb1ad00a81ba20d7040959d4e9120d01c1c6ebdbdf4f38440c82",
+  "pdf_sha256": "539bf03875213f5374dabec0b0fcfec7cd725e7c411d3cb62042da1e3beb461f",
   "source_sha256": {
     "main.tex": "228dcaf5d8d630af502d965be1dde8f564734203dc4abe6f4918f31b2ff98130",
     "sections\\implementation.tex": "64667a0377c26b491804fa708ae06b41b9099511e362e5a74a134a47c6bed791",
     "sections\\results.tex": "9bec96675e548e903a8bbcde76e41b8aac551b1f32c302566d52dae37329a03a",
     "sections\\task.tex": "0bcb5f869938ab962db5f78a07d49e2c24bb62eb59b98c9ddea2727ea946f04e",
     "sections\\theory.tex": "e45e709ae0784a6541015052cc086d2b060c434e3768942c9cc913ee9d75f6be",
-    "sections\\views.tex": "0839f9b3970eb25e27b8372ad2ae102b19c5ce97fd9ea19507a2af39fe004c4b",
+    "sections\\views.tex": "b705fad8d7cf916f83e6e048ed9ce75853543e7ee7d4286352f2f2d35831830f",
     "tables\\accuracy_rows.tex": "ce053ea0f177d5d4080d28481b62591a651661a732f42b5019ece39d14cc87a0",
     "tables\\efficiency_rows.tex": "27dcae5d72cb05b40d2cc1ee97a4c417b5a723462ac821b8860ef1b3338b5b3a"
   },
@@ -42,6 +42,6 @@
     "college": "软件工程学院"
   },
   "command": "latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex",
-  "visual_review": "Personal reflection rewritten from an undergraduate algorithm learner perspective; regularization, pruning/fine-tuning, quantization and MACs interpretation, MNIST and small-network limits discussed; revised page and pagination inspected; no future experiment plans",
+  "visual_review": "Section 5.3 heading updated exactly as requested; revised reflection page rendered and inspected, no overflow or overlap",
   "warnings": []
 }
