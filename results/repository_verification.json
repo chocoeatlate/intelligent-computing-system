@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-29T07:49:52.129607+00:00",
+  "passed": true,
+  "archive_files_verified": true,
+  "official_MNIST_images": 70000,
+  "model_artifacts": 48,
+  "predictions_per_model": 10000,
+  "invariant_tests": 4,
+  "fresh_archive_independent_reload_models": 48,
+  "entrypoint_relocation_and_space_path_checks": true,
+  "source_algorithm_and_original_data_models_results_unchanged": true,
+  "plan_ignored_and_untracked_but_preserved_locally": true,
+  "readme_only_introduction_tracked_directories_and_cross_platform_reproduction": true,
+  "cross_platform_instruction_targets": [
+    "Linux",
+    "Windows via WSL2 Ubuntu"
+  ],
+  "new_environment_installation": "commands and dependency lock checked; entrypoint exercised with isolated mocks; fresh Conda installation not rerun"
+}

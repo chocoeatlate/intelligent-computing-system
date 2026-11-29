@@ -1,6 +1,6 @@
 {
   "root": "/mnt/sdb/xy/\u667a\u80fd\u8ba1\u7b97\u7cfb\u7edf",
-  "created": "2026-11-29T03:16:43.747416+00:00",
+  "created": "2026-11-29T07:50:45.073438+00:00",
   "files": {
     "src/summarize.py": {
       "bytes": 11233,
@@ -42,29 +42,37 @@
       "bytes": 10297,
       "sha256": "8e33d3e23c22a43f5b81b23f9961b6b52fe1e56e6e7a77915ed9ee26e97d65bf"
     },
+    "scripts/python.sh": {
+      "bytes": 381,
+      "sha256": "ff7ceb01ecb2feb99ba8b7667d4e0083af45f1a39c23cbec8a94f88e41a23429"
+    },
+    "scripts/verify_repository.py": {
+      "bytes": 3818,
+      "sha256": "24849cdcc753818b899e32eb350bb084d5df7aab887fe79f94c16a6f72cfed3d"
+    },
     "scripts/finalize.py": {
       "bytes": 633,
       "sha256": "11e30c53658524e487f15a49c7abdfd48ad9e5f1407b330fa397c360af8d72ea"
     },
     "scripts/run_all.sh": {
-      "bytes": 1096,
-      "sha256": "558c66c79d8091eac2451b4b74d79ec325147873d79c3fe481f199a751e94a2a"
+      "bytes": 2060,
+      "sha256": "d973e3ba8ba3679d9d05d2544f3ce486d5e7d98dc8cb4da2df4e758d607006d7"
     },
     "scripts/export_report.py": {
       "bytes": 1085,
       "sha256": "5fa34b53a23c474fdff17912cd81c54f5b0433fd278a44d73e109b8a5592a23b"
     },
     "scripts/setup.sh": {
-      "bytes": 854,
-      "sha256": "ac9035a0d0d6b319d2f57efbde2fe7288335e60dcb79894d470600f155da17f2"
+      "bytes": 835,
+      "sha256": "0364387568e5380c0fdcf18531359bc13d2310c6843d2099e8b4c276bc23f29b"
     },
     "tests/test_invariants.py": {
       "bytes": 1897,
       "sha256": "e44aa7b75c75b6dd279e9ed2a953ee40bc88362862efffb74e003c4632bb6669"
     },
     "tests/README.md": {
-      "bytes": 465,
-      "sha256": "f36be00bd2ea2e758f81a827164c4805372260b8ed94f9ae3cc638b0b298bbd4"
+      "bytes": 434,
+      "sha256": "8a55e530884e752b78175d4f413690b6897c484162f5d1e7a9a679f3d9d416c2"
     },
     "data/split_indices.npz": {
       "bytes": 602188,
@@ -313,6 +321,10 @@
     "results/selection.json": {
       "bytes": 417,
       "sha256": "e9a80801cdf604724882853fad70b26255c572e00eb465820cff34081556c5fd"
+    },
+    "results/repository_verification.json": {
+      "bytes": 789,
+      "sha256": "b7b7817875ffbc46ff3475eecf22d4b4079fab4e5612767f557adc5c3b4000cd"
     },
     "results/status.json": {
       "bytes": 35,
