@@ -1,13 +1,13 @@
 {
   "revision_date": "2026-11-29",
   "pages": 19,
-  "pdf_sha256": "890e480b1c08c5cee162d0fafd41d9483a973e49c055a5c622f096c0acf17889",
+  "pdf_sha256": "3ea3c7dd13288ebef75ed872a7763f221bfe1edca8e60def598871c5fceea1eb",
   "source_sha256": {
-    "main.tex": "6e0fd378df414e8612eee43ae885100c2e8e12b1d09413764aea83016c6f586d",
+    "main.tex": "a983489f722b72151a9b1340a7c92349379f5ad04912c00ec5f6d746e990f572",
     "sections\\implementation.tex": "277788faa84b6e194f45ba9001ff1bd56a9a8a704af92c326a49165fdac2d735",
     "sections\\results.tex": "bb3e129297502c4fda74e95e4127a886dc00ff0e3b61e17e4c61b640c80f2e67",
-    "sections\\task.tex": "023fad9ef0b53ed48edbc25de81e5a0e8d8c4386369efbf2aa7a725e950bc251",
-    "sections\\theory.tex": "4abca515c7eaa0f102cbe0fa1d936147341db61433aa6c76f3efeb71859b392e",
+    "sections\\task.tex": "6c5f4c8e68ccb5a10306abfb02670bf3b363c99009c760cedc0268651c714c7d",
+    "sections\\theory.tex": "032665f26781e3f63ef62a597cf7572ffec8e4c327fbfa8bd1bbf2f7a19f5234",
     "sections\\views.tex": "2da41adfbff474f3c5d4cf52c814917c83025ca237a4f0e71d7e5f1572dc2be3",
     "tables\\accuracy_rows.tex": "ce053ea0f177d5d4080d28481b62591a651661a732f42b5019ece39d14cc87a0",
     "tables\\efficiency_rows.tex": "27dcae5d72cb05b40d2cc1ee97a4c417b5a723462ac821b8860ef1b3338b5b3a"
@@ -42,6 +42,6 @@
     "college": "软件工程学院"
   },
   "command": "latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex",
-  "visual_review": "All 19 rendered pages inspected; exact title, four centered student information lines, no date, abstract block, keywords or running headers; former abstract findings retained in body",
+  "visual_review": "All 19 rendered pages inspected; two-line cover title raised by 1 cm; first section simplified, input and output explanation relocated, PPT bibliography entry removed",
   "warnings": []
 }
