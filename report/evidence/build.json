@@ -1,11 +1,11 @@
 {
   "revision_date": "2026-11-29",
   "pages": 18,
-  "pdf_sha256": "ee08f79731fbae340ad21e3fff160dd079959e55f01efd6e14daaef6d2418a7e",
+  "pdf_sha256": "558a39f5a486c89e867b1018c8a05b0d1c59c9bf2eab130194328c46c4ec9042",
   "source_sha256": {
     "main.tex": "228dcaf5d8d630af502d965be1dde8f564734203dc4abe6f4918f31b2ff98130",
     "sections\\implementation.tex": "64667a0377c26b491804fa708ae06b41b9099511e362e5a74a134a47c6bed791",
-    "sections\\results.tex": "9bec96675e548e903a8bbcde76e41b8aac551b1f32c302566d52dae37329a03a",
+    "sections\\results.tex": "eba450edc9b6a805756ff360d20af4604e1afe966019a25f3fbd231832b3fb93",
     "sections\\task.tex": "a38dede8db74101be128a49be2dd37b71204858ef335aa63d5dfaba4f4393e28",
     "sections\\theory.tex": "e45e709ae0784a6541015052cc086d2b060c434e3768942c9cc913ee9d75f6be",
     "sections\\views.tex": "b705fad8d7cf916f83e6e048ed9ce75853543e7ee7d4286352f2f2d35831830f",
@@ -42,6 +42,6 @@
     "college": "软件工程学院"
   },
   "command": "latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex",
-  "visual_review": "CPU/GPU models appended to section 1.2; clickable GitHub URL placed on a separate line before theory with blank-line spacing; first content page and full pagination reviewed",
+  "visual_review": "Closing error-analysis paragraph kept together on PDF page 15; former orphan line removed from above section 5; pages 15 and 17 rendered and visually verified without footer collision",
   "warnings": []
 }
