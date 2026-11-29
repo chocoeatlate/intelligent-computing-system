@@ -1,6 +1,6 @@
 {
   "root": "/mnt/sdb/xy/\u667a\u80fd\u8ba1\u7b97\u7cfb\u7edf",
-  "created": "2026-11-27T14:11:59.563149+00:00",
+  "created": "2026-11-29T03:16:43.747416+00:00",
   "files": {
     "src/summarize.py": {
       "bytes": 11233,
@@ -37,6 +37,10 @@
     "configs/experiment.json": {
       "bytes": 529,
       "sha256": "09dc00b1ba32b150f2a1754ebe2506260cb5afd514f3f55dacda40817816037b"
+    },
+    "scripts/audit_coursework.py": {
+      "bytes": 10297,
+      "sha256": "8e33d3e23c22a43f5b81b23f9961b6b52fe1e56e6e7a77915ed9ee26e97d65bf"
     },
     "scripts/finalize.py": {
       "bytes": 633,
@@ -361,6 +365,10 @@
     "results/benchmark_raw.jsonl": {
       "bytes": 3779414,
       "sha256": "095c0cf3ed144258894c1b55bc076528021696c3bcf2c12f2554d28d987b7b5a"
+    },
+    "results/review_20261129.json": {
+      "bytes": 17516,
+      "sha256": "c85b4cc722b5e3883f80c2e72d6fff87b02edd8f6bad0ea0d15474cd7dddffbb"
     },
     "results/figures/error_samples.pdf": {
       "bytes": 20450,

@@ -1,0 +1,71 @@
+DATASET PASS: complete 70000 MNIST samples and official checksums
+RECOVERY PASS: 24 training runs, 102 epochs, exact best-weight and optimizer-step checks
+FORWARD MATCH B 42
+FORWARD MATCH D 42
+FORWARD MATCH C 42
+FORWARD MATCH U50-before 42
+FORWARD MATCH U50-FT 42
+FORWARD MATCH U80-before 42
+FORWARD MATCH U80-FT 42
+FORWARD MATCH U90-before 42
+FORWARD MATCH U90-FT 42
+FORWARD MATCH S25-before 42
+FORWARD MATCH S25-FT 42
+FORWARD MATCH S50-before 42
+FORWARD MATCH S50-FT 42
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/_utils.py:413: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  device=storage.device,
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FORWARD MATCH Q-B 42
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FORWARD MATCH Q-S25 42
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FORWARD MATCH Q-S50 42
+FORWARD MATCH B 2026
+FORWARD MATCH D 2026
+FORWARD MATCH C 2026
+FORWARD MATCH U50-before 2026
+FORWARD MATCH U50-FT 2026
+FORWARD MATCH U80-before 2026
+FORWARD MATCH U80-FT 2026
+FORWARD MATCH U90-before 2026
+FORWARD MATCH U90-FT 2026
+FORWARD MATCH S25-before 2026
+FORWARD MATCH S25-FT 2026
+FORWARD MATCH S50-before 2026
+FORWARD MATCH S50-FT 2026
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FORWARD MATCH Q-B 2026
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FORWARD MATCH Q-S25 2026
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FORWARD MATCH Q-S50 2026
+FORWARD MATCH B 3407
+FORWARD MATCH D 3407
+FORWARD MATCH C 3407
+FORWARD MATCH U50-before 3407
+FORWARD MATCH U50-FT 3407
+FORWARD MATCH U80-before 3407
+FORWARD MATCH U80-FT 3407
+FORWARD MATCH U90-before 3407
+FORWARD MATCH U90-FT 3407
+FORWARD MATCH S25-before 3407
+FORWARD MATCH S25-FT 3407
+FORWARD MATCH S50-before 3407
+FORWARD MATCH S50-FT 3407
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FORWARD MATCH Q-B 3407
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FORWARD MATCH Q-S25 3407
+/mnt/sdb/xy/智能计算系统/.conda-envs/ic-hw1-cu121/lib/python3.11/site-packages/torch/ao/quantization/observer.py:229: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+FORWARD MATCH Q-S50 3407
+ALL COURSEWORK AUDIT CHECKS PASSED

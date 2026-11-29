@@ -84,3 +84,16 @@ LaTeX 报告在本地编写，按“题目、算法理论、代码介绍、实�
 全矩阵结果及标准差见 `results/summary.csv`，逐种子数据见 `results/model_metrics.csv`。Q-S50 文件相对基线压缩约 13.30 倍，批处理吞吐约为 3.70 倍；单样本最快的是 S50-FT，约加速 1.61 倍。非结构化零权重不会自动减少密集文件和密集算子执行开销。Dropout 在本次实验中没有明显的平均测试精度收益。
 
 `results/verification.json` 记录 48 个部署文件的独立进程重载检查通过。`results/manifest.json` 提供数据、模型、结果和源码的 SHA-256。论文以本地编写版本为准，仓库中的 `report/` 为最终报告归档副本。
+
+## 2026-11-29 完整性复核
+
+完整 MNIST 的四个官方 gzip 文件均通过 MD5 校验，解压内容一致，共 70,000 张图像；训练/验证/测试为 50,000/10,000/10,000。24 次训练或微调的 102 个正式 epoch 无缺失或重复，Adam 步数分别为 3,128（8 轮）和 1,173（3 轮）。全部部署权重与最佳检查点一致，48 个模型重新前向计算的准确率、交叉熵和 F1 均与原记录一致，中断恢复未导致结果缺失或变化。详细证据见 `results/review_20261129.json`。
+
+复核脚本只读取数据、检查点并重新评估模型，不更新模型参数：
+
+```bash
+CUDA_VISIBLE_DEVICES='' .conda-envs/ic-hw1-cu121/bin/python -m scripts.audit_coursework
+.conda-envs/ic-hw1-cu121/bin/python scripts/finalize.py
+```
+
+PPT 的工具参考在报告中逐项对应：实际使用 PyTorch 和 Torch-Pruning；Brevitas 的 PTQ/QAT、Keras 的高层 API 与 Colab 的算力平台作为方法与工具选型参考。报告正文保留题目、算法理论、代码介绍、实验结果分析、个人见解五部分。

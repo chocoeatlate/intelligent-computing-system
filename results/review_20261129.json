@@ -1,0 +1,701 @@
+{
+  "review_date": "2026-11-29",
+  "root": "/mnt/sdb/xy/智能计算系统",
+  "unchanged_manifest_files": 326,
+  "dataset": {
+    "official_samples": 70000,
+    "train": 50000,
+    "validation": 10000,
+    "test": 10000,
+    "resources": [
+      {
+        "file": "train-images-idx3-ubyte.gz",
+        "samples": 60000,
+        "official_md5_match": true,
+        "raw_gzip_agree": true
+      },
+      {
+        "file": "train-labels-idx1-ubyte.gz",
+        "samples": 60000,
+        "official_md5_match": true,
+        "raw_gzip_agree": true
+      },
+      {
+        "file": "t10k-images-idx3-ubyte.gz",
+        "samples": 10000,
+        "official_md5_match": true,
+        "raw_gzip_agree": true
+      },
+      {
+        "file": "t10k-labels-idx1-ubyte.gz",
+        "samples": 10000,
+        "official_md5_match": true,
+        "raw_gzip_agree": true
+      }
+    ],
+    "splits_disjoint": true,
+    "calibration_within_training": true
+  },
+  "recovery": {
+    "checkpoint_runs": [
+      {
+        "name": "B",
+        "seed": 42,
+        "epochs": 8,
+        "optimizer_steps": 3128,
+        "selected_epoch": 8,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "D",
+        "seed": 42,
+        "epochs": 8,
+        "optimizer_steps": 3128,
+        "selected_epoch": 8,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "C",
+        "seed": 42,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 1,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "U50-FT",
+        "seed": 42,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "U80-FT",
+        "seed": 42,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 1,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "U90-FT",
+        "seed": 42,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "S25-FT",
+        "seed": 42,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 2,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "S50-FT",
+        "seed": 42,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "B",
+        "seed": 2026,
+        "epochs": 8,
+        "optimizer_steps": 3128,
+        "selected_epoch": 6,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "D",
+        "seed": 2026,
+        "epochs": 8,
+        "optimizer_steps": 3128,
+        "selected_epoch": 7,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "C",
+        "seed": 2026,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "U50-FT",
+        "seed": 2026,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 1,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "U80-FT",
+        "seed": 2026,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 2,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "U90-FT",
+        "seed": 2026,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 2,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "S25-FT",
+        "seed": 2026,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "S50-FT",
+        "seed": 2026,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "B",
+        "seed": 3407,
+        "epochs": 8,
+        "optimizer_steps": 3128,
+        "selected_epoch": 7,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "D",
+        "seed": 3407,
+        "epochs": 8,
+        "optimizer_steps": 3128,
+        "selected_epoch": 7,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "C",
+        "seed": 3407,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 1,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "U50-FT",
+        "seed": 3407,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 1,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "U80-FT",
+        "seed": 3407,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "U90-FT",
+        "seed": 3407,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "S25-FT",
+        "seed": 3407,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      },
+      {
+        "name": "S50-FT",
+        "seed": 3407,
+        "epochs": 3,
+        "optimizer_steps": 1173,
+        "selected_epoch": 3,
+        "best_weights_equal_deployment": true
+      }
+    ],
+    "formal_epochs": 102,
+    "unique_logged_epochs": 102,
+    "duplicate_logged_epochs": 0,
+    "masked_before_and_finetune_masks_agree": true,
+    "structured_deletions_match_baseline": true,
+    "optimizer_and_rng_states_present": true,
+    "historical_stops": [
+      "environment installation TLS",
+      "quantization import and smoke compatibility",
+      "nonstructured deployment export filenames",
+      "chat/session pauses"
+    ],
+    "finding": "Complete data, complete epoch sequences, correct update counts and deployed best weights; no result loss or change found after recovery."
+  },
+  "evaluation": {
+    "rechecked_models": [
+      {
+        "name": "B",
+        "seed": 42,
+        "accuracy": 99.08,
+        "loss": 0.028245894703955856,
+        "macro_f1": 0.990708871552005,
+        "matches_original": true
+      },
+      {
+        "name": "D",
+        "seed": 42,
+        "accuracy": 99.11,
+        "loss": 0.028194275290402585,
+        "macro_f1": 0.9909922527935263,
+        "matches_original": true
+      },
+      {
+        "name": "C",
+        "seed": 42,
+        "accuracy": 99.19,
+        "loss": 0.028389960489888472,
+        "macro_f1": 0.9918145411111249,
+        "matches_original": true
+      },
+      {
+        "name": "U50-before",
+        "seed": 42,
+        "accuracy": 99.0,
+        "loss": 0.029774682932160793,
+        "macro_f1": 0.9899031703982784,
+        "matches_original": true
+      },
+      {
+        "name": "U50-FT",
+        "seed": 42,
+        "accuracy": 99.18,
+        "loss": 0.028711348170469865,
+        "macro_f1": 0.9917213307656461,
+        "matches_original": true
+      },
+      {
+        "name": "U80-before",
+        "seed": 42,
+        "accuracy": 98.59,
+        "loss": 0.044727400014549494,
+        "macro_f1": 0.9856697171743527,
+        "matches_original": true
+      },
+      {
+        "name": "U80-FT",
+        "seed": 42,
+        "accuracy": 99.11,
+        "loss": 0.02761498484397307,
+        "macro_f1": 0.9910250716231491,
+        "matches_original": true
+      },
+      {
+        "name": "U90-before",
+        "seed": 42,
+        "accuracy": 93.75,
+        "loss": 0.19137050423622132,
+        "macro_f1": 0.9373296275988423,
+        "matches_original": true
+      },
+      {
+        "name": "U90-FT",
+        "seed": 42,
+        "accuracy": 98.97,
+        "loss": 0.030032911094464362,
+        "macro_f1": 0.9896127216642286,
+        "matches_original": true
+      },
+      {
+        "name": "S25-before",
+        "seed": 42,
+        "accuracy": 93.23,
+        "loss": 0.19652699365615844,
+        "macro_f1": 0.9343214738590293,
+        "matches_original": true
+      },
+      {
+        "name": "S25-FT",
+        "seed": 42,
+        "accuracy": 99.15,
+        "loss": 0.028295428647776136,
+        "macro_f1": 0.9914370067638123,
+        "matches_original": true
+      },
+      {
+        "name": "S50-before",
+        "seed": 42,
+        "accuracy": 57.79,
+        "loss": 1.1851872928619385,
+        "macro_f1": 0.5708384610629273,
+        "matches_original": true
+      },
+      {
+        "name": "S50-FT",
+        "seed": 42,
+        "accuracy": 98.9,
+        "loss": 0.03782144681960344,
+        "macro_f1": 0.9889398756913831,
+        "matches_original": true
+      },
+      {
+        "name": "Q-B",
+        "seed": 42,
+        "accuracy": 99.1,
+        "loss": 0.028104005518840857,
+        "macro_f1": 0.9909361694510247,
+        "matches_original": true
+      },
+      {
+        "name": "Q-S25",
+        "seed": 42,
+        "accuracy": 99.08,
+        "loss": 0.028408467839634976,
+        "macro_f1": 0.9907265261477882,
+        "matches_original": true
+      },
+      {
+        "name": "Q-S50",
+        "seed": 42,
+        "accuracy": 98.81,
+        "loss": 0.03813781478013843,
+        "macro_f1": 0.9880040213368136,
+        "matches_original": true
+      },
+      {
+        "name": "B",
+        "seed": 2026,
+        "accuracy": 99.04,
+        "loss": 0.028804841518757167,
+        "macro_f1": 0.990343728897064,
+        "matches_original": true
+      },
+      {
+        "name": "D",
+        "seed": 2026,
+        "accuracy": 98.97,
+        "loss": 0.02932109054712346,
+        "macro_f1": 0.9896488965574635,
+        "matches_original": true
+      },
+      {
+        "name": "C",
+        "seed": 2026,
+        "accuracy": 99.01,
+        "loss": 0.029761136550786615,
+        "macro_f1": 0.9900386694958134,
+        "matches_original": true
+      },
+      {
+        "name": "U50-before",
+        "seed": 2026,
+        "accuracy": 98.99,
+        "loss": 0.028991768249298912,
+        "macro_f1": 0.9898281968895963,
+        "matches_original": true
+      },
+      {
+        "name": "U50-FT",
+        "seed": 2026,
+        "accuracy": 99.06,
+        "loss": 0.027366007194391567,
+        "macro_f1": 0.990542151715848,
+        "matches_original": true
+      },
+      {
+        "name": "U80-before",
+        "seed": 2026,
+        "accuracy": 98.82,
+        "loss": 0.03485093200840056,
+        "macro_f1": 0.988100420693199,
+        "matches_original": true
+      },
+      {
+        "name": "U80-FT",
+        "seed": 2026,
+        "accuracy": 99.05,
+        "loss": 0.027482947169686668,
+        "macro_f1": 0.9904612184461163,
+        "matches_original": true
+      },
+      {
+        "name": "U90-before",
+        "seed": 2026,
+        "accuracy": 97.44,
+        "loss": 0.09722321419715882,
+        "macro_f1": 0.9740528731987397,
+        "matches_original": true
+      },
+      {
+        "name": "U90-FT",
+        "seed": 2026,
+        "accuracy": 98.93,
+        "loss": 0.030876416544802488,
+        "macro_f1": 0.9892522866539984,
+        "matches_original": true
+      },
+      {
+        "name": "S25-before",
+        "seed": 2026,
+        "accuracy": 96.73,
+        "loss": 0.10977403827905655,
+        "macro_f1": 0.9678138886894985,
+        "matches_original": true
+      },
+      {
+        "name": "S25-FT",
+        "seed": 2026,
+        "accuracy": 99.02,
+        "loss": 0.030418887753318996,
+        "macro_f1": 0.9901618184640608,
+        "matches_original": true
+      },
+      {
+        "name": "S50-before",
+        "seed": 2026,
+        "accuracy": 88.89,
+        "loss": 0.4183560296535492,
+        "macro_f1": 0.882989835358187,
+        "matches_original": true
+      },
+      {
+        "name": "S50-FT",
+        "seed": 2026,
+        "accuracy": 98.64,
+        "loss": 0.041698234458453956,
+        "macro_f1": 0.9863800305075625,
+        "matches_original": true
+      },
+      {
+        "name": "Q-B",
+        "seed": 2026,
+        "accuracy": 98.99,
+        "loss": 0.02893546105772839,
+        "macro_f1": 0.9898236607050205,
+        "matches_original": true
+      },
+      {
+        "name": "Q-S25",
+        "seed": 2026,
+        "accuracy": 98.94,
+        "loss": 0.030758849337941502,
+        "macro_f1": 0.9893355419348561,
+        "matches_original": true
+      },
+      {
+        "name": "Q-S50",
+        "seed": 2026,
+        "accuracy": 98.63,
+        "loss": 0.04202974598575383,
+        "macro_f1": 0.9862764595734548,
+        "matches_original": true
+      },
+      {
+        "name": "B",
+        "seed": 3407,
+        "accuracy": 99.05,
+        "loss": 0.027321064626067527,
+        "macro_f1": 0.9904219942697153,
+        "matches_original": true
+      },
+      {
+        "name": "D",
+        "seed": 3407,
+        "accuracy": 99.1,
+        "loss": 0.028734409914724528,
+        "macro_f1": 0.9909182304365943,
+        "matches_original": true
+      },
+      {
+        "name": "C",
+        "seed": 3407,
+        "accuracy": 99.05,
+        "loss": 0.02769738331270346,
+        "macro_f1": 0.9903796713865823,
+        "matches_original": true
+      },
+      {
+        "name": "U50-before",
+        "seed": 3407,
+        "accuracy": 99.07,
+        "loss": 0.026740580173325725,
+        "macro_f1": 0.9906152287486141,
+        "matches_original": true
+      },
+      {
+        "name": "U50-FT",
+        "seed": 3407,
+        "accuracy": 99.07,
+        "loss": 0.026868466903002992,
+        "macro_f1": 0.9905988150275551,
+        "matches_original": true
+      },
+      {
+        "name": "U80-before",
+        "seed": 3407,
+        "accuracy": 98.73,
+        "loss": 0.03897330564893782,
+        "macro_f1": 0.9871931912053744,
+        "matches_original": true
+      },
+      {
+        "name": "U80-FT",
+        "seed": 3407,
+        "accuracy": 99.1,
+        "loss": 0.026773209207288165,
+        "macro_f1": 0.9909086023628451,
+        "matches_original": true
+      },
+      {
+        "name": "U90-before",
+        "seed": 3407,
+        "accuracy": 95.22,
+        "loss": 0.17974985548257827,
+        "macro_f1": 0.9513839835822955,
+        "matches_original": true
+      },
+      {
+        "name": "U90-FT",
+        "seed": 3407,
+        "accuracy": 98.98,
+        "loss": 0.027442288359068333,
+        "macro_f1": 0.9896684319053621,
+        "matches_original": true
+      },
+      {
+        "name": "S25-before",
+        "seed": 3407,
+        "accuracy": 89.48,
+        "loss": 0.31646659342050554,
+        "macro_f1": 0.9004524926757839,
+        "matches_original": true
+      },
+      {
+        "name": "S25-FT",
+        "seed": 3407,
+        "accuracy": 99.08,
+        "loss": 0.028100874001096236,
+        "macro_f1": 0.9907146808270314,
+        "matches_original": true
+      },
+      {
+        "name": "S50-before",
+        "seed": 3407,
+        "accuracy": 51.85,
+        "loss": 1.3095524349212646,
+        "macro_f1": 0.4987376897409722,
+        "matches_original": true
+      },
+      {
+        "name": "S50-FT",
+        "seed": 3407,
+        "accuracy": 98.7,
+        "loss": 0.04302698611086234,
+        "macro_f1": 0.9869299631549643,
+        "matches_original": true
+      },
+      {
+        "name": "Q-B",
+        "seed": 3407,
+        "accuracy": 98.99,
+        "loss": 0.02777502005547867,
+        "macro_f1": 0.9898269583439439,
+        "matches_original": true
+      },
+      {
+        "name": "Q-S25",
+        "seed": 3407,
+        "accuracy": 99.03,
+        "loss": 0.028480239044944757,
+        "macro_f1": 0.9901957005970823,
+        "matches_original": true
+      },
+      {
+        "name": "Q-S50",
+        "seed": 3407,
+        "accuracy": 98.75,
+        "loss": 0.04315582229178399,
+        "macro_f1": 0.9874294874985321,
+        "matches_original": true
+      }
+    ],
+    "quantized_models": [
+      {
+        "name": "Q-B",
+        "seed": 42,
+        "quantized_core_layers": 4
+      },
+      {
+        "name": "Q-S25",
+        "seed": 42,
+        "quantized_core_layers": 4
+      },
+      {
+        "name": "Q-S50",
+        "seed": 42,
+        "quantized_core_layers": 4
+      },
+      {
+        "name": "Q-B",
+        "seed": 2026,
+        "quantized_core_layers": 4
+      },
+      {
+        "name": "Q-S25",
+        "seed": 2026,
+        "quantized_core_layers": 4
+      },
+      {
+        "name": "Q-S50",
+        "seed": 2026,
+        "quantized_core_layers": 4
+      },
+      {
+        "name": "Q-B",
+        "seed": 3407,
+        "quantized_core_layers": 4
+      },
+      {
+        "name": "Q-S25",
+        "seed": 3407,
+        "quantized_core_layers": 4
+      },
+      {
+        "name": "Q-S50",
+        "seed": 3407,
+        "quantized_core_layers": 4
+      }
+    ],
+    "primary_timing_measurements": 480,
+    "retry_timing_measurements": 50,
+    "all_96_model_batch_conditions_have_five_selected_rounds": true,
+    "original_timing_summaries_reproduced": true
+  },
+  "requirements": {
+    "MNIST_and_simple_CNN": true,
+    "network_training": true,
+    "dropout_and_pruning": true,
+    "INT8_PTQ": true,
+    "five_report_sections": true,
+    "PPT_tool_reference": {
+      "Torch-Pruning": "actually used for structural pruning",
+      "PyTorch": "training, masking and CPU PTQ",
+      "Brevitas": "PTQ/QAT reference; PTQ implemented using PyTorch",
+      "Keras_Colab": "reference alternatives; remote PyTorch workflow chosen"
+    }
+  },
+  "passed": true
+}

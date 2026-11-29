@@ -11,9 +11,9 @@ MNIST 分类属于监督学习：训练样本 $(x_i,y_i)$ 同时包含图像与�
 \subsection{CNN 的构造与前向计算}
 卷积层的局部感受野限制每次计算观察的空间区域；权重共享让同一卷积核在整张图像上检测相似模式。不同输出通道对应不同特征响应。设输入通道数为 $C_{\mathrm{in}}$、输出通道数为 $C_{\mathrm{out}}$、卷积核大小为 $K$，单个输出为
 \begin{equation}
-u_{o,h,w}=b_o+\sum_{c=1}^{C_{\mathrm{in}}}\sum_{a=1}^{K}\sum_{b=1}^{K}W_{o,c,a,b}x_{c,h+a,w+b},
+u_{o,h,w}=b_o+\sum_{c=1}^{C_{\mathrm{in}}}\sum_{a=0}^{K-1}\sum_{b=0}^{K-1}W_{o,c,a,b}x_{c,hS-P+a,wS-P+b},
 \end{equation}
-其中 $b_o$ 是偏置。上式省略了边界处的补零索引。步长 stride 决定窗口移动距离，padding 决定边界补零，膨胀率为 1 时，输出边长为
+其中 $b_o$ 是偏置，$S$ 为步长，$P$ 为补零宽度；超出原图像范围的输入取零。步长 stride 决定窗口移动距离，padding 决定边界补零，膨胀率为 1 时，输出边长为
 \begin{equation}
 H_{\mathrm{out}}=\left\lfloor\frac{H_{\mathrm{in}}+2P-K}{S}\right\rfloor+1.
 \end{equation}
@@ -89,7 +89,7 @@ FP32 用 32 位浮点数表示，INT8 使用 8 位整数容器表示离散值。
 q=\operatorname{clamp}\left(\operatorname{round}(x/s)+z,q_{\min},q_{\max}\right),\qquad
 \widehat x=s(q-z).
 \end{equation}
-舍入将数值映射到最近量化级，截断将超出范围的值限制在端点；两者都会产生量化误差。对称量化使用围绕零点的尺度，非对称量化还调节零点以适应偏斜分布。逐张量量化共用一组参数，逐通道量化为不同输出通道分别设置尺度，更适合各通道幅值差别明显的权重。
+舍入将数值映射到最近量化级，截断将超出范围的值限制在端点；两者都会产生量化误差。对称量化采用关于实数零对称的范围，有符号权重的整数零点通常取 0；非对称量化还调节零点以适应偏斜分布。逐张量量化共用一组参数，逐通道量化为不同输出通道分别设置尺度，更适合各通道幅值差别明显的权重。
 
 本实验采用静态训练后量化 PTQ：完成 FP32 训练后，用固定训练校准样本前向统计激活分布，不更新梯度。observer 负责收集数值范围或直方图，随后转换为量化算子\cite{quant}。相对地，QAT 在训练中模拟量化误差并更新参数；Brevitas 支持这些研究流程\cite{brevitas}，本次作业选择 PTQ 完成量化要求。
 
