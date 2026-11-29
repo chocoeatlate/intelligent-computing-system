@@ -1,10 +1,10 @@
 {
   "revision_date": "2026-11-29",
   "pages": 18,
-  "pdf_sha256": "946ce176b4272fbfad563ab6cdb231333ff32e4b9ba9725d9c6836dad4ba8fa0",
+  "pdf_sha256": "455a70010995a6a79cfde5ba3b6bdf0f74388e4cfdc36982bc47eae23fc73cbe",
   "source_sha256": {
     "main.tex": "228dcaf5d8d630af502d965be1dde8f564734203dc4abe6f4918f31b2ff98130",
-    "sections\\implementation.tex": "1f1653c9432596a4c60d046222e7bacda2fbc26572ed3fe301f58f5ce7e4e120",
+    "sections\\implementation.tex": "64667a0377c26b491804fa708ae06b41b9099511e362e5a74a134a47c6bed791",
     "sections\\results.tex": "9bec96675e548e903a8bbcde76e41b8aac551b1f32c302566d52dae37329a03a",
     "sections\\task.tex": "0bcb5f869938ab962db5f78a07d49e2c24bb62eb59b98c9ddea2727ea946f04e",
     "sections\\theory.tex": "e45e709ae0784a6541015052cc086d2b060c434e3768942c9cc913ee9d75f6be",
@@ -42,6 +42,6 @@
     "college": "软件工程学院"
   },
   "command": "latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=build main.tex",
-  "visual_review": "All revised report pages inspected; final personal views fit on one page; technical data and formulas retained; no checksum strings, typesetting discussion, interruption narrative or future experiment plans in report text",
+  "visual_review": "Section 3.5 listing made a separate display block with 10 pt above/below spacing; affected pages and full report thumbnails checked; no text/frame overlap",
   "warnings": []
 }
