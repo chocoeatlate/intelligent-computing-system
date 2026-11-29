@@ -5,21 +5,33 @@
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{智能计算系统第一次实验作业}\fancyhead[R]{MNIST CNN 压缩实验}\fancyfoot[C]{\thepage}
-\setlength{\headheight}{15pt}
+\pagestyle{plain}
 \setlength{\parindent}{2em}\setlength{\parskip}{0.3em}
 \captionsetup{font=small,labelfont=bf}
 \lstset{language=Python,basicstyle=\ttfamily\small,breaklines=true,columns=fullflexible,frame=single,rulecolor=\color{gray!40},keywordstyle=\color{blue!60!black},commentstyle=\color{gray},showstringspaces=false}
 \newcommand{\fig}[4][0.96]{\begin{figure}[htbp]\centering\includegraphics[width=#1\linewidth]{figures/#2.pdf}\caption{#3}\label{#4}\end{figure}}
 \makeatletter\let\inputrows\@@input\makeatother
-\title{基于 MNIST 的轻量 CNN 构建与训练\\\large Dropout、剪枝和 INT8 量化的实验比较}
-\author{班级：2024级1班\\姓名：许阳\\学号：10245101409}
-\date{2026 年 11 月 29 日}
+\hypersetup{pdftitle={智能计算系统第一次实验作业：神经网络构建、训练、参数量化和稀疏化},pdfauthor={许阳}}
 \begin{document}
-\maketitle
-\input{sections/abstract}
-\clearpage
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\centering
+\vspace*{2.8cm}
+{\zihao{2}\bfseries
+智能计算系统第一次实验作业：\\[0.6em]
+神经网络构建、训练、\\[0.4em]
+参数量化和稀疏化\par}
+\vfill
+{\zihao{4}\renewcommand{\arraystretch}{1.65}
+\begin{tabular}{c}
+学院：软件工程学院\\
+班级：2024级1班\\
+姓名：许阳\\
+学号：10245101409
+\end{tabular}\par}
+\vspace*{3.5cm}
+\end{titlepage}
+\hypersetup{pageanchor=true}
 {\small\setlength{\parskip}{0pt}\tableofcontents}
 \clearpage
 \input{sections/task}
