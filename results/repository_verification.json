@@ -18,5 +18,17 @@
   "new_environment_installation": "commands and dependency lock checked; entrypoint exercised with isolated mocks; fresh Conda installation not rerun",
   "documentation_updated_at": "2026-11-29T08:03:44.134859+00:00",
   "documentation_no_typesetting_details": true,
-  "reproduction_commands_concise_without_environment_tutorial": true
+  "reproduction_commands_concise_without_environment_tutorial": true,
+  "report_review": {
+    "pages": 18,
+    "prose_revised_for_clear_natural_coursework_style": true,
+    "no_checksum_values_in_report_text": true,
+    "no_typesetting_explanation_in_report_or_readmes": true,
+    "experimental_data_and_formulas_preserved": true
+  },
+  "repository_visibility_requested": "public",
+  "prepublication_history_text_scan": {
+    "text_blobs_checked": 253,
+    "credential_findings": 0
+  }
 }

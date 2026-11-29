@@ -27,7 +27,7 @@
 
 ## 复现指令
 
-Linux 或 Windows WSL2 下执行，需具备私有仓库访问权限：
+Linux 或 Windows WSL2 下执行:
 
 ```bash
 git clone https://github.com/chocoeatlate/intelligent-computing-system.git
